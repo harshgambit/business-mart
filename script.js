@@ -261,4 +261,48 @@
       }
     });
   }
+
+
+  /* ---------- Day / night mode toggle ---------- */
+  var themeToggle = document.getElementById("theme-toggle");
+  function syncThemeButton() {
+    if (!themeToggle) return;
+    var isDay = document.documentElement.getAttribute("data-theme") === "day";
+    themeToggle.setAttribute("aria-pressed", String(isDay));
+    themeToggle.setAttribute("aria-label", isDay ? "Switch to night mode" : "Switch to day mode");
+    themeToggle.title = isDay ? "Night mode" : "Day mode";
+  }
+  syncThemeButton();
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      var root = document.documentElement;
+      var isDayNow = root.getAttribute("data-theme") !== "day";
+      root.classList.add("theme-switching");
+      if (isDayNow) root.setAttribute("data-theme", "day");
+      else root.removeAttribute("data-theme");
+      try { localStorage.setItem("bm-theme", isDayNow ? "day" : "night"); } catch (e) {}
+      syncThemeButton();
+      window.setTimeout(function () { root.classList.remove("theme-switching"); }, 600);
+    });
+  }
+
+  /* ---------- Animated cards: pointer tilt + spotlight (fine pointers only) ---------- */
+  if (!prefersReducedMotion && window.matchMedia("(pointer: fine)").matches) {
+    document.querySelectorAll(".motion-card").forEach(function (card) {
+      card.addEventListener("pointermove", function (event) {
+        if (!card.classList.contains("is-visible")) return;
+        var rect = card.getBoundingClientRect();
+        var px = (event.clientX - rect.left) / rect.width;
+        var py = (event.clientY - rect.top) / rect.height;
+        card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
+        card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
+        var rotateY = (px - 0.5) * 10;
+        var rotateX = (0.5 - py) * 10;
+        card.style.transform = "perspective(1100px) rotateX(" + rotateX.toFixed(2) + "deg) rotateY(" + rotateY.toFixed(2) + "deg)";
+      });
+      card.addEventListener("pointerleave", function () {
+        card.style.transform = "";
+      });
+    });
+  }
 })();
