@@ -1,21 +1,63 @@
-# Business Mart — Single-page website
+# Business Mart — Digital Growth Partner Website
 
-A responsive, static single-page agency website built with plain HTML, CSS and JavaScript. Its visual direction follows the Harshv portfolio: near-black surfaces, electric violet accents, bold uppercase typography and glass navigation. No build step or package installation is required.
+A responsive, static single-page website for **Business Mart**, a digital growth
+partner helping startups, SMEs and established companies in India and worldwide
+with website design & development, SEO, AEO (answer engine optimization),
+AI-powered business solutions, digital strategy and analytics.
+
+**Visual identity:** near-black editorial surfaces, electric violet accents
+(`#7000ff` / `#9d6aff`), Inter typography with system serif italic accents.
+No build step or package installation is required.
 
 ## Run locally
-Open `index.html` in a browser.
 
-## Deploy
-Import this repository into Vercel as a static site. No build command is required; the output directory can be left blank or set to `.`.
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
 
-## Before publishing
-1. Replace `hello@businessmart.example` in `index.html` with the official Business Mart enquiry email.
-2. Replace the BM text mark with the approved logo if one exists.
-3. Add real project examples, testimonials and verified company details when supplied. The current capability panels are illustrative and are explicitly not presented as client case studies.
-4. Review the service list and remove anything Business Mart does not actually provide.
-5. Add a privacy notice if you later connect analytics, cookies or a third-party enquiry form.
+> Note: the contact form POSTs to `/api/contact`, which only runs as a Vercel
+> serverless function. Locally (static server) submissions will show the
+> designed error state — that's expected. On Vercel it works end-to-end.
+
+## Deploy (Vercel)
+
+Import this repository into Vercel as a static site — no build command, output
+directory `.` (or blank). The `api/contact.js` function is picked up
+automatically.
+
+**Required environment variable:** `WEB3FORMS_ACCESS_KEY` — set it in the
+Vercel project settings. The enquiry form proxies through Web3Forms
+server-side; no keys or email addresses are exposed in frontend code.
 
 ## Structure
-- `index.html` — page content and SEO metadata
-- `styles.css` — responsive layout, visual system and motion
-- `script.js` — mobile navigation, reveal-on-scroll and cursor glow
+
+- `index.html` — semantic page content, SEO/Open Graph metadata, JSON-LD
+  (ProfessionalService, WebSite, FAQPage)
+- `styles.css` — the full design system (tokens, sections, responsive rules)
+- `script.js` — mobile navigation, scroll reveal, active-section tracking,
+  service pre-fill, and the enquiry-form handler
+- `api/contact.js` — Vercel serverless endpoint proxying enquiries to Web3Forms
+- `favicon.svg`, `og-cover.png` — brand icons / social share image
+
+## Page journey
+
+Hero → About → Services → Why Business Mart → Selected capabilities → Process
+→ Industries & markets → FAQ → CTA → enquiry form (integrated in the footer).
+
+Service cards, work cards and CTAs link to the form and pre-fill its subject
+(e.g. “SEO & organic visibility”), which is why the form asks for a subject.
+
+## Before publishing — checklist
+
+1. Confirm `WEB3FORMS_ACCESS_KEY` is set in Vercel (the form returns a
+   friendly “not configured yet” message until it is).
+2. Replace the `BM` text mark with the approved logo if one exists
+   (`favicon.svg` / `.brand-mark` in `styles.css`).
+3. Add real project examples, case studies and testimonials only when
+   supplied — the current “Selected capabilities” panels are illustrative
+   and explicitly labelled as such (no invented clients or statistics).
+4. Review the service list and remove anything Business Mart does not
+   actually provide.
+5. Add a privacy notice if analytics, cookies or third-party trackers are
+   added later.
