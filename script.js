@@ -92,3 +92,29 @@ document.addEventListener("keydown", event => {
     menuButton?.focus();
   }
 });
+
+
+// Footer contact form — sends enquiries through the server-side Web3Forms proxy.
+const contactForm = document.querySelector("#contact-form");
+const contactSubmit = document.querySelector("#contact-submit");
+const formFeedback = document.querySelector("#form-feedback");
+contactForm?.addEventListener("submit", async event => {
+  event.preventDefault();
+  if (!contactForm.reportValidity() || contactSubmit?.disabled) return;
+  const formData = new FormData(contactForm);
+  const payload = Object.fromEntries(formData.entries());
+  if (payload.botcheck) return;
+  if (contactSubmit) { contactSubmit.disabled = true; contactSubmit.textContent = "Sending..."; }
+  if (formFeedback) { formFeedback.className = "form-feedback"; formFeedback.textContent = "Sending your enquiry securely..."; }
+  try {
+    const response = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || !result.success) throw new Error(result.message || "The email service rejected this enquiry. Please try again later.");
+    contactForm.reset();
+    if (formFeedback) { formFeedback.className = "form-feedback is-success"; formFeedback.textContent = "Thanks for reaching out. Your message has been sent successfully."; }
+  } catch (error) {
+    if (formFeedback) { formFeedback.className = "form-feedback is-error"; formFeedback.textContent = error instanceof Error ? error.message : "Something went wrong. Please try again in a moment."; }
+  } finally {
+    if (contactSubmit) { contactSubmit.disabled = false; contactSubmit.textContent = "Send Message ↗"; }
+  }
+});
