@@ -39,7 +39,8 @@ server-side; no keys or email addresses are exposed in frontend code.
 - `script.js` — mobile navigation, scroll reveal, active-section tracking,
   service pre-fill, and the enquiry-form handler
 - `api/contact.js` — Vercel serverless endpoint proxying enquiries to Web3Forms
-- `favicon.svg`, `og-cover.png` — brand icons / social share image
+- `logo.svg` (primary logo lockup), `logo-mark.svg` (BM monogram), `favicon.svg`,
+  `og-cover.png` — brand assets and social share image
 
 ## Page journey
 
@@ -54,8 +55,9 @@ Service cards, work cards and CTAs link to the form and pre-fill its subject
 
 1. Confirm `WEB3FORMS_ACCESS_KEY` is set in Vercel (the form returns a
    friendly “not configured yet” message until it is).
-2. Replace the `BM` text mark with the approved logo if one exists
-   (`favicon.svg` / `.brand-mark` in `styles.css`).
+2. The BM monogram logo (`logo.svg` / `logo-mark.svg`) is integrated in the
+   header, footer, hero panel, favicon and social share image. Swap the SVG
+   paths if an approved final logo is supplied later.
 3. Add real project examples, case studies and testimonials only when
    supplied — the current “Selected capabilities” panels are illustrative
    and explicitly labelled as such (no invented clients or statistics).
