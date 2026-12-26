@@ -92,3 +92,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #a8
 @media(hover:hover) and (pointer:fine){.signal-track:hover{animation-play-state:paused}}
 @media(max-width:760px){.edge-section{padding-top:85px;padding-bottom:85px}.edge-heading{grid-template-columns:1fr;gap:18px;margin-bottom:34px}.edge-heading .section-kicker{margin-bottom:8px}.edge-heading h2{font-size:clamp(52px,13vw,76px)}.edge-heading>p:last-child{font-size:12px}.edge-grid{grid-template-columns:1fr}.edge-card{min-height:245px;border-right:0;border-bottom:1px solid rgba(255,255,255,.1);padding:23px}.edge-card:last-child{border-bottom:0}.edge-symbol{margin:22px 0 16px}.edge-foot{left:23px;bottom:20px}.signal-strip{padding:14px 0}.signal-track{gap:25px}.signal-track span{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.signal-track{animation:none;min-width:0;flex-wrap:wrap;justify-content:center}.scroll-progress{display:none}}
+
+.desktop-nav a.is-active{color:#fff;position:relative}
+.desktop-nav a.is-active:after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;border-radius:2px;background:#7000ff;box-shadow:0 0 10px rgba(112,0,255,.7)}
+@media(max-width:680px){.desktop-nav a.is-active:after{bottom:-5px;right:auto;width:20px}}
