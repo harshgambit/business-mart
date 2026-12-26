@@ -8,12 +8,9 @@
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#050505">
   <link rel="canonical" href="https://business-mart-nu.vercel.app/">
-
-  <!-- Favicon: BM monogram -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="favicon.svg">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Business Mart">
   <meta property="og:title" content="Business Mart — Build. Grow. Lead.">
@@ -26,7 +23,6 @@
   <meta property="twitter:description" content="Web development, SEO, AEO, AI solutions and digital strategy — one connected growth partner.">
   <meta property="twitter:image" content="https://business-mart-nu.vercel.app/og-cover.png">
 
-  <!-- Structured data: organisation, website, services -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -69,7 +65,6 @@
     ]
   }
   </script>
-  <!-- Structured data: FAQ (mirrors the visible FAQ section) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -92,7 +87,6 @@
     /* Day mode: apply saved preference before first paint */
     try { if (localStorage.getItem("bm-theme") === "day") document.documentElement.setAttribute("data-theme", "day"); } catch (e) {}
   </script>
-  <!-- Fonts: Inter only (system serif italic accents need no download) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
@@ -110,11 +104,10 @@
         <span class="brand-name">business<span>mart</span><small>Build. Grow. Lead.</small></span>
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#approach">Process</a>
-        <a href="#industries">Who we serve</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -134,89 +127,69 @@
     <!-- ============ Hero ============ -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell">
-        <p class="hero-eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span> Digital growth &amp; technology partner <span class="eyebrow-line" aria-hidden="true"></span> Indore, India · Serving worldwide</p>
+        <p class="hero-eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span> Digital growth for the modern business <span class="eyebrow-line" aria-hidden="true"></span> Indore · India &amp; Worldwide</p>
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="overline reveal">For companies that want to compete — and keep up — online.</p>
-            <h1 id="hero-title" class="hero-brand reveal"><span class="verb">Build<span class="verb-dot">.</span></span><span class="verb">Grow<span class="verb-dot">.</span></span><span class="verb"><em class="serif-accent">Lead.</em></span></h1>
-            <p class="hero-lead reveal">Business Mart helps startups, SMEs and established companies build a stronger digital foundation, grow their visibility, and move forward with technology — bringing web development, search, AI and strategy together in one connected plan.</p>
+            <h1 id="hero-title" class="hero-brand reveal"><span class="verb">We Build</span><span class="verb"><em class="serif-accent">Digital</em></span><span class="verb">Growth.</span></h1>
+            <p class="hero-lead reveal">Web, SEO, AEO, AI and strategy — brought together into one connected system for businesses that want to be found, trusted and chosen.</p>
             <div class="hero-actions reveal">
               <a class="btn btn-primary" href="#contact" data-service="New project enquiry">Start a project <span aria-hidden="true">↗</span></a>
               <a class="btn btn-ghost" href="#services">Explore our services <span aria-hidden="true">↓</span></a>
             </div>
-            <ul class="hero-points reveal">
-              <li>Websites that establish credibility</li>
-              <li>Visibility across Google and AI platforms</li>
-              <li>AI &amp; automation that simplify operations</li>
-            </ul>
+            <p class="hero-note-line reveal"><span aria-hidden="true">✳</span> Indore-based <span aria-hidden="true">·</span> Backed by Metal-India LLP <span aria-hidden="true">·</span> Serving India &amp; worldwide</p>
           </div>
 
-          <div class="hero-visual reveal" role="img" aria-label="Business Mart panel listing its four core capabilities: web, search, AI and strategy">
-            <div class="monogram-panel">
-              <div class="monogram-top"><span>Business Mart</span><span class="monogram-index">Est. for what’s next</span></div>
-              <div class="monogram-main">
-                <span class="monogram-label">Digital growth, engineered</span>
-                <svg class="hero-logo" viewBox="0 0 68 68" aria-hidden="true" focusable="false"><path fill-rule="evenodd" fill="#f5f5f2" d="M11 15H23a10.5 10.5 0 0 1 0 21H25a8.5 8.5 0 0 1 0 17V53H11Z M19 20H23a4 4 0 0 1 0 8H19Z M19 38H25a4 4 0 0 1 0 8H19Z"/><path fill="#9d6aff" d="M36 53V15h6l5.5 10 5.5-10h6v38h-6V30l-5.5 9L42 30v23Z"/></svg>
-                <p>One connected partner for<br>your web, visibility and systems.</p>
-              </div>
-              <ol class="monogram-list">
-                <li><span>01</span> Web</li>
-                <li><span>02</span> Search</li>
-                <li><span>03</span> AI</li>
-                <li><span>04</span> Strategy</li>
-              </ol>
+          <div class="status-panel motion-card reveal" aria-label="Illustrative Business Mart growth systems status panel">
+            <div class="status-top">
+              <span class="status-brand">
+                <svg class="status-logo" viewBox="0 0 68 68" aria-hidden="true" focusable="false"><rect x="3" y="3" width="62" height="62" rx="16" fill="#0a0a0c" stroke="#7000ff" stroke-opacity="0.65" stroke-width="1.5"/><path fill-rule="evenodd" fill="#f5f5f2" d="M11 15H23a10.5 10.5 0 0 1 0 21H25a8.5 8.5 0 0 1 0 17V53H11Z M19 20H23a4 4 0 0 1 0 8H19Z M19 38H25a4 4 0 0 1 0 8H19Z"/><path fill="#9d6aff" d="M36 53V15h6l5.5 10 5.5-10h6v38h-6V30l-5.5 9L42 30v23Z"/></svg>
+                <span>businessmart<small>growth systems</small></span>
+              </span>
+              <span class="status-running"><i aria-hidden="true"></i>Running</span>
             </div>
-            <p class="visual-caption"><span>Fig. 01</span> Build. Grow. Lead.</p>
+            <div class="status-env"><span>Growth environment</span><span class="status-env-live">/ Live</span></div>
+            <p class="status-title">Ready to grow.</p>
+            <ul class="status-rows">
+              <li><span>Website</span><b><i class="dot-ok" aria-hidden="true"></i>Operational</b></li>
+              <li><span>Search &amp; AI visibility</span><b><i class="dot-ok" aria-hidden="true"></i>Ready</b></li>
+              <li><span>Automation</span><b><i class="dot-ok" aria-hidden="true"></i>Connected</b></li>
+            </ul>
+            <div class="status-flow">
+              <div class="status-flow-head"><span>Activity flow</span><span>Illustrative · 24h</span></div>
+              <div class="flow-bars" aria-hidden="true">
+                <span style="--h:38%"></span><span style="--h:52%"></span><span style="--h:45%"></span><span style="--h:63%"></span><span style="--h:55%"></span><span style="--h:70%"></span><span style="--h:62%"></span><span style="--h:78%"></span><span style="--h:58%"></span><span style="--h:72%"></span><span style="--h:84%"></span><span style="--h:66%"></span><span style="--h:90%"></span><span style="--h:74%"></span><span style="--h:82%"></span><span style="--h:95%"></span><span style="--h:70%"></span><span style="--h:84%"></span><span style="--h:76%"></span><span style="--h:92%"></span><span style="--h:64%"></span><span style="--h:78%"></span><span style="--h:72%"></span><span style="--h:88%"></span>
+              </div>
+              <div class="status-flow-axis" aria-hidden="true"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>Now</span></div>
+            </div>
+            <p class="status-terminal"><code>build · grow · lead</code><span>ready ↗</span></p>
           </div>
-        </div>
-
-        <div class="hero-meta reveal" aria-hidden="true">
-          <span>Build a stronger foundation</span>
-          <span class="scroll-cue">Scroll to explore <span>↓</span></span>
-          <span>Grow · Lead with technology</span>
         </div>
       </div>
     </section>
 
-    <!-- Brand pillars strip -->
-    <div class="strip" aria-label="The Business Mart approach: build a stronger digital foundation, grow your visibility, lead with technology">
-      <div class="shell strip-inner">
-        <span>Build a stronger foundation</span><i aria-hidden="true">✳</i>
-        <span>Grow your visibility</span><i aria-hidden="true">✳</i>
-        <span>Lead with technology</span><i aria-hidden="true">✳</i>
+    <!-- Spec strip -->
+    <div class="spec-strip" aria-label="Business Mart at a glance">
+      <div class="shell spec-grid">
+        <div class="spec-item reveal"><span class="spec-no">01</span><div><b>Five core services</b><small>Web to AI</small></div></div>
+        <div class="spec-item reveal"><span class="spec-no">02</span><div><b>Indore-based</b><small>Backed by Metal-India LLP</small></div></div>
+        <div class="spec-item reveal"><span class="spec-no">03</span><div><b>Clear scope</b><small>Confirmed before work begins</small></div></div>
+        <div class="spec-item reveal"><span class="spec-no">04</span><div><b>One connected plan</b><small>Strategy-led, start to finish</small></div></div>
+        <div class="spec-item reveal"><span class="spec-no">05</span><div><b>Clear next steps</b><small>After every enquiry</small></div></div>
       </div>
     </div>
-
-    <!-- ============ About / positioning ============ -->
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="shell">
-        <div class="section-head reveal">
-          <p class="kicker">01 / Who we are</p>
-          <h2 id="about-title">More than a web agency.<br><span>A digital growth partner.</span></h2>
-        </div>
-        <div class="about-grid">
-          <p class="about-lead reveal">Business Mart helps startups, entrepreneurs, small and medium-sized businesses, and established companies build, strengthen and grow their digital presence.</p>
-          <div class="about-body reveal">
-            <p>Based in Indore, Madhya Pradesh, and backed by Metal-India LLP, we combine technology, digital visibility and intelligent business solutions to help companies compete in the modern digital economy. That means one connected view across the things that shape how customers find you, judge you and choose you.</p>
-            <p>Traditional projects often deliver a single piece in isolation — a website here, a campaign there. We start from your business goals instead, then bring together the website, search presence, AI discoverability and internal systems that support them.</p>
-            <p class="about-quote">Build a stronger digital foundation. Grow your visibility. <em>Lead with technology.</em></p>
-            <div class="about-pills" aria-label="Who and where Business Mart serves">
-              <span>Indore, India</span><span>Backed by Metal-India LLP</span><span>International markets</span><span>Remote-first</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- ============ Services ============ -->
     <section class="section services" id="services" aria-labelledby="services-title">
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">02 / What we do</p>
-            <h2 id="services-title">Five capabilities.<br><span>One growth strategy.</span></h2>
+            <p class="kicker">Our services</p>
+            <h2 id="services-title">Five services.<br><span>One standard of care.</span></h2>
           </div>
-          <p class="head-note">Engage us for one focused need, or combine capabilities into a coordinated roadmap. Either way, the work is shaped around a clear business outcome.</p>
+          <div>
+            <p class="head-note">Start with one focused need, or combine services into a connected growth roadmap — either way, the work is shaped around a clear business outcome.</p>
+            <a class="card-link head-link" href="#contact" data-service="Advice on where to start">Not sure where to start? <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
 
         <div class="service-grid">
@@ -254,7 +227,7 @@
             <ul class="service-list">
               <li>Clear, direct answers on the questions buyers ask</li>
               <li>Consistent, structured business information</li>
-              <li>Services built to complement your SEO</li>
+              <li>Built to complement your SEO, not replace it</li>
             </ul>
             <a class="card-link" href="#contact" data-service="AEO (Answer Engine Optimization)">Discuss AEO <span aria-hidden="true">↗</span></a>
           </article>
@@ -289,7 +262,7 @@
             <div class="service-top"><span class="service-no">06</span><span class="service-tag">Start here</span></div>
             <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             <h3>Not sure which you need?</h3>
-            <p>Tell us about your business and where you want to take it. We’ll recommend a sensible next step — one focused service, or a connected plan.</p>
+            <p>Tell us about your business and where you want to take it. We will recommend a sensible next step — one focused service, or a connected plan.</p>
             <ul class="service-list">
               <li>No obligation to proceed</li>
               <li>Plain language, clear next steps</li>
@@ -300,128 +273,82 @@
       </div>
     </section>
 
+    <!-- ============ About ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="about-layout">
+          <div class="reveal">
+            <p class="kicker">About Business Mart</p>
+            <h2 id="about-title">More than a web agency.<br><span>Your digital growth partner.</span></h2>
+            <p class="about-text">Business Mart brings together web development, search visibility, AI solutions and business strategy under one roof. Based in Indore, Madhya Pradesh and backed by Metal-India LLP, we partner with startups, SMEs, entrepreneurs and established organizations in India and international markets.</p>
+            <p class="about-text">Rather than delivering disconnected pieces, we start from your business goals and build one connected digital presence — a website that earns trust, content that search engines and AI can understand, and systems that give your team time back.</p>
+            <ul class="check-list">
+              <li>Strategy-led, Indore-based team — backed by Metal-India LLP</li>
+              <li>One connected plan across web, search, AI and systems</li>
+              <li>Transparent communication at every step</li>
+              <li>Built for startups through to established organizations</li>
+            </ul>
+            <a class="card-link" href="#approach">See how we work <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <div class="sync-panel motion-card reveal" aria-label="Illustrative Business Mart growth system panel">
+            <div class="sync-top"><span>Growth system</span><span class="sync-live"><i aria-hidden="true"></i>In sync</span></div>
+            <div class="sync-rows">
+              <div class="sync-row"><span class="sync-badge">ST</span><span><b>Strategy</b><small>Goals &amp; roadmap</small></span></div>
+              <div class="sync-row"><span class="sync-badge">WB</span><span><b>Web</b><small>Design &amp; development</small></span></div>
+              <div class="sync-row"><span class="sync-badge">SV</span><span><b>Search &amp; AI</b><small>Visibility &amp; discovery</small></span></div>
+              <div class="sync-row"><span class="sync-badge">AU</span><span><b>Automation</b><small>Workflows &amp; systems</small></span></div>
+            </div>
+            <div class="sync-core">
+              <svg class="sync-logo" viewBox="0 0 68 68" aria-hidden="true" focusable="false"><path fill-rule="evenodd" fill="#f5f5f2" d="M11 15H23a10.5 10.5 0 0 1 0 21H25a8.5 8.5 0 0 1 0 17V53H11Z M19 20H23a4 4 0 0 1 0 8H19Z M19 38H25a4 4 0 0 1 0 8H19Z"/><path fill="#9d6aff" d="M36 53V15h6l5.5 10 5.5-10h6v38h-6V30l-5.5 9L42 30v23Z"/></svg>
+              <p><b>One shared plan</b><small>Strategy + Web + Visibility + Systems</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ Why Business Mart ============ -->
     <section class="section why" aria-labelledby="why-title">
       <div class="shell">
-        <div class="section-head reveal">
-          <p class="kicker">03 / Why Business Mart</p>
-          <h2 id="why-title">Technology in service<br><span>of the business.</span></h2>
-          <p class="head-note head-note-below">Tools are easy to buy. Making them work together, toward a clear goal, is the valuable part.</p>
-        </div>
-        <div class="why-grid">
-          <article class="why-card reveal">
-            <span class="why-no">01</span>
-            <span class="why-symbol" aria-hidden="true">↗</span>
-            <h3>Strategy before tools.</h3>
-            <p>We start with the outcome you need — credibility, visibility, enquiries, efficiency — then choose the right mix of technology to achieve it.</p>
-            <p class="why-foot">Purposeful by design</p>
-          </article>
-          <article class="why-card reveal">
-            <span class="why-no">02</span>
-            <span class="why-symbol" aria-hidden="true">◎</span>
-            <h3>One connected picture.</h3>
-            <p>Your website, search presence, AI discoverability and operations should reinforce each other — not operate as separate, disconnected projects.</p>
-            <p class="why-foot">Connected thinking</p>
-          </article>
-          <article class="why-card reveal">
-            <span class="why-no">03</span>
-            <span class="why-symbol" aria-hidden="true">✳</span>
-            <h3>Built to keep improving.</h3>
-            <p>Launch is a starting point, not the finish line. Clear measurement and thoughtful iteration keep the work useful as your business grows.</p>
-            <p class="why-foot">Continuous progress</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ Animated capability cards ============ -->
-    <section class="section motion" id="motion" aria-labelledby="motion-title">
-      <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">04 / In motion</p>
-            <h2 id="motion-title">Details that bring<br><span>the experience alive.</span></h2>
+            <p class="kicker">Why businesses choose us</p>
+            <h2 id="why-title">We don’t just build websites.<br><span>We solve business problems.</span></h2>
           </div>
-          <p class="head-note">Thoughtful motion guides attention and makes interfaces feel responsive. A look at the kind of detail we build into digital experiences — move your cursor over a card.</p>
+          <p class="head-note">Technology should serve a business outcome — credibility, visibility, enquiries or time saved. That is how every engagement is judged.</p>
         </div>
 
-        <div class="motion-grid">
-          <article class="motion-card reveal">
-            <div class="motion-stage" aria-hidden="true">
-              <div class="motion-browser">
-                <div class="motion-browser-bar"><i></i><i></i><i></i><span>Your brand / Online</span></div>
-                <div class="motion-browser-body">
-                  <span class="skl skl-title"></span>
-                  <span class="skl skl-line"></span>
-                  <span class="skl skl-line short"></span>
-                  <span class="motion-cta"></span>
-                  <span class="motion-cursor"></span>
-                </div>
-              </div>
-            </div>
-            <div class="work-meta">
-              <p class="work-kicker">Web experiences</p>
-              <h3>Interfaces people enjoy using.</h3>
-              <p>Interfaces that respond to every hover, tap and scroll — clear, fast and quietly delightful.</p>
-              <a class="card-link" href="#contact" data-service="Website design & development">Discuss a website <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="motion-card reveal">
-            <div class="motion-stage" aria-hidden="true">
-              <div class="motion-search">
-                <span class="motion-search-label">Search / AI discovery</span>
-                <p class="motion-query">&ldquo;Who can help me?&rdquo;<span class="caret"></span></p>
-                <div class="motion-result">
-                  <span class="motion-spark">✳</span>
-                  <span><b>Your business, understood.</b><small>Relevant. Useful. Discoverable.</small></span>
-                  <span class="search-arrow">↗</span>
-                </div>
-              </div>
-            </div>
-            <div class="work-meta">
-              <p class="work-kicker">Search &amp; AI visibility</p>
-              <h3>Be understood, instantly.</h3>
-              <p>Content structured so search engines — and AI platforms — can grasp and surface what you do.</p>
-              <a class="card-link" href="#contact" data-service="AEO (Answer Engine Optimization)">Discuss visibility <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="motion-card reveal">
-            <div class="motion-stage" aria-hidden="true">
-              <div class="motion-network">
-                <span class="network-ring"><i class="network-dot nd-1"></i><i class="network-dot nd-2"></i></span>
-                <span class="network-ring ring-reverse"><i class="network-dot nd-3"></i><i class="network-dot nd-4"></i></span>
-                <span class="network-core">✳</span>
-              </div>
-            </div>
-            <div class="work-meta">
-              <p class="work-kicker">AI &amp; automation</p>
-              <h3>Workflows that keep moving.</h3>
-              <p>Connected tools and quiet automation, so routine work progresses without constant attention.</p>
-              <a class="card-link" href="#contact" data-service="AI & business automation">Discuss automation <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
+        <div class="why-card-grid">
+          <article class="why-solid reveal"><span class="why-no">01</span><h3>Strategy before tools</h3><p>We start with the outcome you need, then choose the right mix of design, technology and visibility.</p></article>
+          <article class="why-solid reveal"><span class="why-no">02</span><h3>One connected picture</h3><p>Your website, search presence, AI discoverability and operations reinforce each other — not operate in silos.</p></article>
+          <article class="why-solid reveal"><span class="why-no">03</span><h3>International standards</h3><p>Modern, fast, accessible practices — delivered with the personal attention of an Indore-based firm.</p></article>
+          <article class="why-solid reveal"><span class="why-no">04</span><h3>Responsive communication</h3><p>Clear updates and plain language at every step, so you always know what is happening and why.</p></article>
+          <article class="why-solid reveal"><span class="why-no">05</span><h3>Transparent scope</h3><p>Priorities, timeline and investment are confirmed before work begins — no surprises halfway through.</p></article>
+          <article class="why-solid reveal"><span class="why-no">06</span><h3>Built to keep improving</h3><p>Launch is a starting point. Measurement and thoughtful iteration keep the work useful as you grow.</p></article>
         </div>
-        <p class="work-note reveal"><span>Note</span> Illustrative interface sketches — an interactive look at capability areas, not client work.</p>
       </div>
     </section>
 
-    <!-- ============ Work / capabilities ============ -->
+    <!-- ============ Selected work / capabilities ============ -->
     <section class="section work" id="work" aria-labelledby="work-title">
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">05 / Selected capabilities</p>
-            <h2 id="work-title">Different starting points.<br><span>One clear direction.</span></h2>
+            <p class="kicker">Selected capabilities</p>
+            <h2 id="work-title">Clear capability.<br><span>Honestly labelled.</span></h2>
           </div>
-          <p class="head-note">Launching, strengthening or modernizing — we shape the work around where your business needs to go next.</p>
+          <div>
+            <p class="head-note">Illustrative interface concepts showing how we approach common business challenges. Each is labelled by status — no borrowed client work.</p>
+            <a class="card-link head-link" href="#contact" data-service="General enquiry">Discuss your project <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
 
         <div class="work-grid">
-          <article class="work-card work-card-wide reveal">
-            <div class="work-visual work-visual-web" aria-hidden="true">
-              <div class="browser-mock">
+          <article class="work-card work-card-wide motion-card reveal">
+            <div class="work-visual work-visual-web">
+              <span class="work-chip">Illustrative concept</span>
+              <div class="browser-mock" aria-hidden="true">
                 <div class="browser-bar"><i></i><i></i><i></i><span>Your brand / Online</span></div>
                 <div class="browser-body">
                   <b>Make the first<br>impression <em>count.</em></b>
@@ -430,16 +357,17 @@
               </div>
             </div>
             <div class="work-meta">
-              <p class="work-kicker">01 / Digital foundation</p>
+              <p class="work-kicker">Business websites</p>
               <h3>From first website to full rebuild.</h3>
-              <p>Establish a credible, high-performing digital home that supports every enquiry that follows.</p>
+              <p>Establish a credible, high-performing digital home with a clear enquiry journey behind it.</p>
               <a class="card-link" href="#contact" data-service="Website design & development">Discuss a website <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="work-card reveal">
-            <div class="work-visual work-visual-search" aria-hidden="true">
-              <div class="search-mock">
+          <article class="work-card motion-card reveal">
+            <div class="work-visual work-visual-search">
+              <span class="work-chip">Illustrative concept</span>
+              <div class="search-mock" aria-hidden="true">
                 <span class="search-label">Search / AI discovery</span>
                 <p class="search-query">“Who can help me?”</p>
                 <div class="search-result">
@@ -451,16 +379,17 @@
               </div>
             </div>
             <div class="work-meta">
-              <p class="work-kicker">02 / Search &amp; AI visibility</p>
+              <p class="work-kicker">Search &amp; AI visibility</p>
               <h3>Be found where decisions start.</h3>
               <p>A stronger presence across Google search and the AI platforms customers increasingly ask first.</p>
               <a class="card-link" href="#contact" data-service="SEO (Search Engine Optimization)">Discuss visibility <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="work-card reveal">
-            <div class="work-visual work-visual-systems" aria-hidden="true">
-              <div class="orbit-mock">
+          <article class="work-card motion-card reveal">
+            <div class="work-visual work-visual-systems">
+              <span class="work-chip">Illustrative concept</span>
+              <div class="orbit-mock" aria-hidden="true">
                 <span class="orbit-center">↗<small>Progress</small></span>
                 <span class="orbit-dot orbit-dot-1"></span>
                 <span class="orbit-dot orbit-dot-2"></span>
@@ -470,14 +399,14 @@
               </div>
             </div>
             <div class="work-meta">
-              <p class="work-kicker">03 / Smarter operations</p>
+              <p class="work-kicker">Automation &amp; workflows</p>
               <h3>Give your team room to focus.</h3>
               <p>Connect your processes and automate repetitive work, so operations support growth instead of slowing it.</p>
               <a class="card-link" href="#contact" data-service="AI & business automation">Discuss automation <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
-        <p class="work-note reveal"><span>Note</span> Illustrative capability areas — not client case studies or performance claims.</p>
+        <p class="work-note reveal"><span>Note</span> Illustrative capability areas — not client case studies or performance claims. Move your cursor over a card to interact.</p>
       </div>
     </section>
 
@@ -486,95 +415,75 @@
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">06 / How we work</p>
-            <h2 id="process-title">A clear path from<br><span>goal to growth.</span></h2>
+            <p class="kicker">Our process</p>
+            <h2 id="process-title">Our growth plan.<br><span>Six steps, no surprises.</span></h2>
           </div>
-          <p class="head-note">Structured enough to keep work transparent, flexible enough to fit your business and timeline.</p>
+          <p class="head-note">A clear, collaborative process that takes a goal from first conversation to a live, improving digital presence.</p>
         </div>
 
-        <ol class="process-list">
-          <li class="process-row reveal">
-            <span class="process-no">01</span>
-            <div class="process-body">
-              <h3>Understand</h3>
-              <p>We learn about your business, customers, market and current digital setup before recommending anything.</p>
-            </div>
-            <span class="process-tag">Discovery</span>
-            <span class="process-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li class="process-row reveal">
-            <span class="process-no">02</span>
-            <div class="process-body">
-              <h3>Plan</h3>
-              <p>We agree priorities, scope and a practical roadmap across design, technology, visibility and operations.</p>
-            </div>
-            <span class="process-tag">Strategy</span>
-            <span class="process-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li class="process-row reveal">
-            <span class="process-no">03</span>
-            <div class="process-body">
-              <h3>Build</h3>
-              <p>We design, develop and connect the website, content and systems your business needs — clearly communicated throughout.</p>
-            </div>
-            <span class="process-tag">Execution</span>
-            <span class="process-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li class="process-row reveal">
-            <span class="process-no">04</span>
-            <div class="process-body">
-              <h3>Grow &amp; improve</h3>
-              <p>We measure what matters, learn from real signals, and refine — so progress continues after launch.</p>
-            </div>
-            <span class="process-tag">Optimization</span>
-            <span class="process-arrow" aria-hidden="true">↗</span>
-          </li>
-        </ol>
+        <div class="process-grid">
+          <article class="process-card reveal"><span class="process-no">01</span><h3>Discovery</h3><p>We understand your business, customers, goals and current digital setup.</p></article>
+          <article class="process-card reveal"><span class="process-no">02</span><h3>Strategy &amp; planning</h3><p>A practical roadmap with priorities, scope and timeline agreed before work begins.</p></article>
+          <article class="process-card reveal"><span class="process-no">03</span><h3>Design &amp; experience</h3><p>Designs shaped around your brand and enquiry goals, reviewed and approved with you.</p></article>
+          <article class="process-card reveal"><span class="process-no">04</span><h3>Development &amp; content</h3><p>Clean, fast build with search and AI discoverability structured in from the start.</p></article>
+          <article class="process-card reveal"><span class="process-no">05</span><h3>Testing &amp; review</h3><p>Checks across devices, browsers, speed and accessibility before anything goes live.</p></article>
+          <article class="process-card reveal"><span class="process-no">06</span><h3>Launch &amp; improve</h3><p>We launch, measure what matters, and keep refining the next opportunity.</p></article>
+        </div>
       </div>
     </section>
 
-    <!-- ============ Who we serve / markets ============ -->
-    <section class="section industries" id="industries" aria-labelledby="industries-title">
+    <!-- ============ Toolkit marquee ============ -->
+    <section class="section toolkit" aria-labelledby="toolkit-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="kicker">Capabilities in practice</p>
+          <h2 id="toolkit-title">Our growth <span>toolkit.</span></h2>
+        </div>
+      </div>
+      <div class="marquee" aria-label="Capabilities and platforms Business Mart works with">
+        <div class="marquee-track">
+          <span class="tool-pill">Responsive websites</span><span class="tool-pill">Technical SEO</span><span class="tool-pill">AEO &amp; structured data</span><span class="tool-pill">AI workflow automation</span><span class="tool-pill">Analytics &amp; measurement</span><span class="tool-pill">Digital strategy</span>
+          <span class="tool-pill" aria-hidden="true">Responsive websites</span><span class="tool-pill" aria-hidden="true">Technical SEO</span><span class="tool-pill" aria-hidden="true">AEO &amp; structured data</span><span class="tool-pill" aria-hidden="true">AI workflow automation</span><span class="tool-pill" aria-hidden="true">Analytics &amp; measurement</span><span class="tool-pill" aria-hidden="true">Digital strategy</span>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track marquee-reverse">
+          <span class="tool-pill">Google Search Console</span><span class="tool-pill">Schema.org</span><span class="tool-pill">Content systems</span><span class="tool-pill">Landing pages</span><span class="tool-pill">Workflow automation</span><span class="tool-pill">Conversion optimization</span>
+          <span class="tool-pill">Google Search Console</span><span class="tool-pill">Schema.org</span><span class="tool-pill">Content systems</span><span class="tool-pill">Landing pages</span><span class="tool-pill">Workflow automation</span><span class="tool-pill">Conversion optimization</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Field notes ============ -->
+    <section class="section notes" aria-labelledby="notes-title">
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">07 / Who we work with</p>
-            <h2 id="industries-title">Built for businesses<br><span>at every stage.</span></h2>
+            <p class="kicker">Field notes</p>
+            <h2 id="notes-title">Practical notes on<br><span>growing online.</span></h2>
           </div>
-          <p class="head-note">Different starting points, different goals — the same need for a digital presence that earns trust and supports growth.</p>
+          <p class="head-note">Short, useful thinking from the work — no hype, no jargon. Bring us the question behind yours.</p>
         </div>
 
-        <ul class="audience-grid">
-          <li class="audience-card reveal">
-            <span class="audience-no">A</span>
-            <h3>Startups &amp; emerging companies</h3>
-            <p>Establish credibility early, with a foundation that can scale as your product, team and customer base grow.</p>
-          </li>
-          <li class="audience-card reveal">
-            <span class="audience-no">B</span>
-            <h3>Small &amp; medium-sized businesses</h3>
-            <p>Compete more effectively online — clearer presence, stronger visibility, and systems that give time back.</p>
-          </li>
-          <li class="audience-card reveal">
-            <span class="audience-no">C</span>
-            <h3>Entrepreneurs &amp; business owners</h3>
-            <p>Turn an idea or established expertise into a digital presence that supports enquiries and day-to-day operations.</p>
-          </li>
-          <li class="audience-card reveal">
-            <span class="audience-no">D</span>
-            <h3>Established organizations</h3>
-            <p>Modernize what’s working, connect what’s fragmented, and keep improving performance as markets change.</p>
-          </li>
-        </ul>
-
-        <div class="market-strip reveal">
-          <div>
-            <h3>Indore roots. Worldwide reach.</h3>
-            <p>Based in Indore, Madhya Pradesh and backed by Metal-India LLP, we serve clients across India and worldwide — remote-first, with structured communication and clear milestones, wherever you are.</p>
-          </div>
-          <div class="market-pills" aria-label="Markets served">
-            <span>Indore, India</span><span>Backed by Metal-India LLP</span><span>Worldwide</span>
-          </div>
+        <div class="note-grid">
+          <article class="note-card reveal">
+            <p class="note-top"><span>Guide 01</span></p>
+            <h3>Start with the outcome, not the deliverable</h3>
+            <p>Begin with the decision your customers must make easier — an enquiry, a booking, time saved — then scope the smallest useful step that proves it.</p>
+            <a class="card-link" href="#contact" data-service="Advice: scoping a digital project">Talk it through <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="note-card reveal">
+            <p class="note-top"><span>Guide 02</span></p>
+            <h3>Automate the repetitive work first</h3>
+            <p>Look for work that is frequent, rule-based and draining attention. Map the process first — automation should simplify work, not hide confusion.</p>
+            <a class="card-link" href="#contact" data-service="Advice: what to automate first">Talk it through <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="note-card reveal">
+            <p class="note-top"><span>Guide 03</span></p>
+            <h3>How search finds you now</h3>
+            <p>Google results and AI answers both reward clear structure, genuinely useful content and accurate business information working together.</p>
+            <a class="card-link" href="#contact" data-service="Advice: SEO and AEO">Talk it through <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
       </div>
     </section>
@@ -584,10 +493,13 @@
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">08 / Questions, answered clearly</p>
-            <h2 id="faq-title">Before<br><span>we begin.</span></h2>
+            <p class="kicker">Questions</p>
+            <h2 id="faq-title">Got questions?<br><span>We’ve got answers.</span></h2>
           </div>
-          <p class="head-note">Straight answers, before you commit to anything. Something else on your mind? <a class="inline-link" href="#contact" data-service="General enquiry">Ask us directly</a>.</p>
+          <div>
+            <p class="head-note">Still curious about something? Send us a message and we will point you in the right direction.</p>
+            <a class="btn btn-ghost head-link" href="#contact" data-service="General enquiry">Ask us anything <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
 
         <div class="faq-list">
@@ -630,9 +542,9 @@
     <!-- ============ CTA band ============ -->
     <section class="cta-band" aria-labelledby="cta-title">
       <div class="shell reveal">
-        <p class="kicker">09 / Your next move</p>
-        <h2 id="cta-title">Ready to strengthen<br><span>your foundation?</span></h2>
-        <p>Tell us about your business and your goals. We’ll reply with clear, sensible next steps — whatever stage you’re at.</p>
+        <p class="kicker">Ready when you are</p>
+        <h2 id="cta-title">Ready to build<br><span>your next stage?</span></h2>
+        <p>Tell us about your business and your goals. We will reply with clear, sensible next steps — whatever stage you are at.</p>
         <a class="btn btn-primary" href="#contact" data-service="General enquiry">Start an enquiry <span aria-hidden="true">↓</span></a>
       </div>
     </section>
@@ -645,7 +557,7 @@
         <div class="contact-copy reveal">
           <p class="kicker">Let’s talk / Tell us your goal</p>
           <h2 id="contact-title">Let’s <span>move.</span></h2>
-          <p class="contact-lead">Have a project in mind, a visibility challenge, or an operation you’d like to simplify? A few details here are enough for us to reply with something useful.</p>
+          <p class="contact-lead">Have a project in mind, a visibility challenge, or an operation you would like to simplify? A few details here are enough for us to reply with something useful.</p>
           <ul class="contact-points">
             <li>One focused service, or a connected growth roadmap</li>
             <li>For startups, SMEs and established organizations</li>
@@ -678,10 +590,9 @@
             <p class="field-hint" id="hint-message">At least 10 characters. The more context you share, the more useful our reply.</p>
             <p class="field-error" id="error-message" role="alert" hidden></p>
           </div>
-          <!-- Honeypot: hidden from real visitors, catches automated spam -->
           <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="form-honeypot">
           <div class="form-submit">
-            <p class="form-feedback" id="form-feedback" aria-live="polite">We’ll reply by email with clear next steps after reviewing your enquiry.</p>
+            <p class="form-feedback" id="form-feedback" aria-live="polite">We will reply by email with clear next steps after reviewing your enquiry.</p>
             <button class="btn btn-primary" type="submit" id="contact-submit">Send message <span aria-hidden="true">↗</span></button>
           </div>
         </form>
@@ -694,18 +605,17 @@
         <span class="brand-name">business<span>mart</span><small>Build. Grow. Lead.</small></span>
       </a>
       <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#approach">Process</a>
-        <a href="#industries">Who we serve</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
       <p class="footer-tagline">Build. Grow. Lead.</p>
     </div>
     <div class="shell footer-bottom">
-      <span>© <span id="year">2026</span> Business Mart. All rights reserved.</span>
+      <span>© <span id="year">2026</span> Business Mart · Backed by Metal-India LLP. All rights reserved.</span>
       <span>Indore, India · Worldwide</span>
       <a class="back-top" href="#top">Back to top ↑</a>
     </div>

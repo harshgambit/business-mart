@@ -47,10 +47,12 @@ server-side; no keys or email addresses are exposed in frontend code.
 
 ## Page journey
 
-Hero (Build. Grow. Lead.) → About → Services (five capabilities + start-here card)
-→ Why Business Mart → In motion (animated cards) → Selected capabilities →
-Process → Who we serve & markets → FAQ → CTA → enquiry form (footer), with a
-day-mode toggle in the header.
+Hero with live status panel (Build. Grow. Lead.) → spec strip → Services (five
+capabilities + start-here card) → About with growth-system panel → Why Business
+Mart (six cards) → Selected capabilities (animated, tilt-interactive cards) →
+Process (six steps) → toolkit marquee → field notes → FAQ → CTA → enquiry
+form (footer), with a day-mode toggle in the header. Section structure follows
+a premium agency pattern; all branding, copy and claims are Business Mart's own.
 
 Service cards, work cards and CTAs link to the form and pre-fill its subject
 (e.g. “SEO & organic visibility”), which is why the form asks for a subject.
