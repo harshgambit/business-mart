@@ -40,3 +40,46 @@ if (customCursor && window.matchMedia("(pointer:fine)").matches) {
     item.addEventListener("pointerleave", () => { customCursor.style.transform = "translate(-50%,-50%) scale(1)"; });
   });
 }
+
+// Scroll progress and active navigation state.
+const progressBar = document.querySelector(".scroll-progress span");
+const navLinks = [...document.querySelectorAll(".desktop-nav a")];
+const trackedSections = navLinks
+  .map(link => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+let scrollTicking = false;
+const updateScrollUI = () => {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+  if (progressBar) progressBar.style.transform = `scaleX(${Math.min(1, Math.max(0, progress))})`;
+  scrollTicking = false;
+};
+window.addEventListener("scroll", () => {
+  if (!scrollTicking) {
+    window.requestAnimationFrame(updateScrollUI);
+    scrollTicking = true;
+  }
+}, { passive: true });
+updateScrollUI();
+
+if ("IntersectionObserver" in window && trackedSections.length) {
+  const sectionObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach(link => {
+        const active = link.getAttribute("href") === `#${entry.target.id}`;
+        link.classList.toggle("is-active", active);
+        if (active) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    });
+  }, { rootMargin: "-35% 0px -55% 0px" });
+  trackedSections.forEach(section => sectionObserver.observe(section));
+}
+
+// Avoid leaving the custom pointer visible over touch devices or after tab changes.
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && customCursor) customCursor.style.opacity = "0";
+  else if (customCursor) customCursor.style.opacity = "1";
+});
