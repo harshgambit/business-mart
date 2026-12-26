@@ -83,3 +83,12 @@ document.addEventListener("visibilitychange", () => {
   if (document.hidden && customCursor) customCursor.style.opacity = "0";
   else if (customCursor) customCursor.style.opacity = "1";
 });
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && nav?.classList.contains("open")) {
+    nav.classList.remove("open");
+    menuButton?.setAttribute("aria-expanded", "false");
+    menuButton?.setAttribute("aria-label", "Open navigation");
+    menuButton?.focus();
+  }
+});
