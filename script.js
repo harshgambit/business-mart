@@ -36,7 +36,7 @@
         menuButton.focus();
       }
     });
-    window.matchMedia("(min-width: 901px)").addEventListener("change", function (event) {
+    window.matchMedia("(min-width: 1101px)").addEventListener("change", function (event) {
       if (event.matches) setMenu(false);
     });
   }
