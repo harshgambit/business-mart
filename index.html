@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Business Mart — Digital Growth Partner for Web, SEO, AEO &amp; AI</title>
-  <meta name="description" content="Business Mart is a digital growth and technology partner helping startups, SMEs and established companies build stronger websites, improve search and AI visibility, and automate operations.">
+  <meta name="description" content="Indore-based Business Mart, backed by Metal-India LLP, helps startups, SMEs and established companies grow with websites, SEO, AEO, AI automation and strategy.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#050505">
   <link rel="canonical" href="https://business-mart-nu.vercel.app/">
@@ -37,8 +37,10 @@
         "name": "Business Mart",
         "url": "https://business-mart-nu.vercel.app/",
         "slogan": "Build. Grow. Lead.",
-        "description": "Business Mart is a technology-driven digital growth partner that helps startups, entrepreneurs, small and medium-sized businesses, and established companies build, strengthen and grow their digital presence through website design and development, SEO, answer engine optimization, AI and automation, and digital strategy.",
+        "description": "Business Mart is an Indore-based, technology-driven digital growth partner backed by Metal-India LLP. It helps startups, entrepreneurs, small and medium-sized businesses, and established companies build, strengthen and grow their digital presence through website design and development, SEO, answer engine optimization, AI and automation, and digital strategy.",
         "areaServed": [{ "@type": "Country", "name": "India" }, { "@type": "Place", "name": "Worldwide" }],
+        "address": { "@type": "PostalAddress", "addressLocality": "Indore", "addressRegion": "Madhya Pradesh", "addressCountry": "IN" },
+        "parentOrganization": { "@type": "Organization", "name": "Metal-India LLP" },
         "makesOffer": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Design & Development", "description": "Modern, responsive, high-performance websites that establish credibility and help businesses convert visitors into customers." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Search Engine Optimization (SEO)", "description": "Improved search visibility, organic traffic and discoverability across Google and other search engines." } },
@@ -78,7 +80,7 @@
       { "@type": "Question", "name": "How is Business Mart different from a traditional web development agency?", "acceptedAnswer": { "@type": "Answer", "text": "A traditional agency typically delivers a single project. Business Mart takes a connected view: your website, search visibility, AI discoverability, content and operations should reinforce each other. That means we start with your business goals and recommend the right combination of services, rather than selling a single deliverable in isolation." } },
       { "@type": "Question", "name": "Can I start with just one service?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Many engagements begin with one focused need — a new website, better search visibility, or a specific automation. From there, we can build toward a broader, connected growth strategy when it makes sense for your business." } },
       { "@type": "Question", "name": "What is AEO, in plain terms?", "acceptedAnswer": { "@type": "Answer", "text": "SEO helps people find you in traditional search results. AEO (answer engine optimization) helps AI-powered platforms such as ChatGPT and Gemini understand your business information and content accurately, so they can surface it when someone asks a relevant question. The two work best together." } },
-      { "@type": "Question", "name": "Who do you work with, and where?", "acceptedAnswer": { "@type": "Answer", "text": "We work with startups and emerging companies, small and medium-sized businesses, entrepreneurs and business owners, and established organizations — in India and in international markets. We work in a remote-first way, with structured communication and clear milestones." } },
+      { "@type": "Question", "name": "Who do you work with, and where?", "acceptedAnswer": { "@type": "Answer", "text": "We are based in Indore, Madhya Pradesh, backed by Metal-India LLP. We work with startups and emerging companies, small and medium-sized businesses, entrepreneurs and business owners, and established organizations — in India and in international markets, in a remote-first way with structured communication and clear milestones." } },
       { "@type": "Question", "name": "How does a project begin?", "acceptedAnswer": { "@type": "Answer", "text": "With a conversation about your business, your goals, your timeline and your current digital setup. From there, we recommend a sensible scope and clear next steps before any work begins." } },
       { "@type": "Question", "name": "How much does a project cost?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the scope — a focused website, an ongoing SEO program and a custom automation are very different investments. Pricing is confirmed after the initial conversation, based on your goals and requirements. Share a few details in the enquiry form and we will respond with sensible next steps." } },
       { "@type": "Question", "name": "Do you guarantee rankings, traffic or AI citations?", "acceptedAnswer": { "@type": "Answer", "text": "No responsible partner can guarantee a specific ranking, traffic level or AI citation. What we can do is build sound technical foundations, publish genuinely useful content, structure your information clearly, and measure progress honestly — then keep improving." } }
@@ -86,6 +88,10 @@
   }
   </script>
 
+  <script>
+    /* Day mode: apply saved preference before first paint */
+    try { if (localStorage.getItem("bm-theme") === "day") document.documentElement.setAttribute("data-theme", "day"); } catch (e) {}
+  </script>
   <!-- Fonts: Inter only (system serif italic accents need no download) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,6 +118,10 @@
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to day mode" title="Day mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.8A8.2 8.2 0 1 1 10.2 4 6.6 6.6 0 0 0 20 13.8Z"/></svg>
+      </button>
       <a class="header-cta" href="#contact" data-service="General enquiry">Start a project <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span><span></span>
@@ -124,7 +134,7 @@
     <!-- ============ Hero ============ -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell">
-        <p class="hero-eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span> Digital growth &amp; technology partner <span class="eyebrow-line" aria-hidden="true"></span> India · Worldwide</p>
+        <p class="hero-eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span> Digital growth &amp; technology partner <span class="eyebrow-line" aria-hidden="true"></span> Indore, India · Serving worldwide</p>
         <div class="hero-grid">
           <div class="hero-copy">
             <p class="overline reveal">For companies that want to compete — and keep up — online.</p>
@@ -187,11 +197,11 @@
         <div class="about-grid">
           <p class="about-lead reveal">Business Mart helps startups, entrepreneurs, small and medium-sized businesses, and established companies build, strengthen and grow their digital presence.</p>
           <div class="about-body reveal">
-            <p>We combine technology, digital visibility and intelligent business solutions to help companies compete in the modern digital economy. That means one connected view across the things that shape how customers find you, judge you and choose you.</p>
+            <p>Based in Indore, Madhya Pradesh, and backed by Metal-India LLP, we combine technology, digital visibility and intelligent business solutions to help companies compete in the modern digital economy. That means one connected view across the things that shape how customers find you, judge you and choose you.</p>
             <p>Traditional projects often deliver a single piece in isolation — a website here, a campaign there. We start from your business goals instead, then bring together the website, search presence, AI discoverability and internal systems that support them.</p>
             <p class="about-quote">Build a stronger digital foundation. Grow your visibility. <em>Lead with technology.</em></p>
             <div class="about-pills" aria-label="Who and where Business Mart serves">
-              <span>India</span><span>International markets</span><span>Remote-first</span>
+              <span>Indore, India</span><span>Backed by Metal-India LLP</span><span>International markets</span><span>Remote-first</span>
             </div>
           </div>
         </div>
@@ -324,12 +334,85 @@
       </div>
     </section>
 
+    <!-- ============ Animated capability cards ============ -->
+    <section class="section motion" id="motion" aria-labelledby="motion-title">
+      <div class="shell">
+        <div class="section-head split reveal">
+          <div>
+            <p class="kicker">04 / In motion</p>
+            <h2 id="motion-title">Details that bring<br><span>the experience alive.</span></h2>
+          </div>
+          <p class="head-note">Thoughtful motion guides attention and makes interfaces feel responsive. A look at the kind of detail we build into digital experiences — move your cursor over a card.</p>
+        </div>
+
+        <div class="motion-grid">
+          <article class="motion-card reveal">
+            <div class="motion-stage" aria-hidden="true">
+              <div class="motion-browser">
+                <div class="motion-browser-bar"><i></i><i></i><i></i><span>Your brand / Online</span></div>
+                <div class="motion-browser-body">
+                  <span class="skl skl-title"></span>
+                  <span class="skl skl-line"></span>
+                  <span class="skl skl-line short"></span>
+                  <span class="motion-cta"></span>
+                  <span class="motion-cursor"></span>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <p class="work-kicker">Web experiences</p>
+              <h3>Interfaces people enjoy using.</h3>
+              <p>Interfaces that respond to every hover, tap and scroll — clear, fast and quietly delightful.</p>
+              <a class="card-link" href="#contact" data-service="Website design & development">Discuss a website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="motion-card reveal">
+            <div class="motion-stage" aria-hidden="true">
+              <div class="motion-search">
+                <span class="motion-search-label">Search / AI discovery</span>
+                <p class="motion-query">&ldquo;Who can help me?&rdquo;<span class="caret"></span></p>
+                <div class="motion-result">
+                  <span class="motion-spark">✳</span>
+                  <span><b>Your business, understood.</b><small>Relevant. Useful. Discoverable.</small></span>
+                  <span class="search-arrow">↗</span>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <p class="work-kicker">Search &amp; AI visibility</p>
+              <h3>Be understood, instantly.</h3>
+              <p>Content structured so search engines — and AI platforms — can grasp and surface what you do.</p>
+              <a class="card-link" href="#contact" data-service="AEO (Answer Engine Optimization)">Discuss visibility <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="motion-card reveal">
+            <div class="motion-stage" aria-hidden="true">
+              <div class="motion-network">
+                <span class="network-ring"><i class="network-dot nd-1"></i><i class="network-dot nd-2"></i></span>
+                <span class="network-ring ring-reverse"><i class="network-dot nd-3"></i><i class="network-dot nd-4"></i></span>
+                <span class="network-core">✳</span>
+              </div>
+            </div>
+            <div class="work-meta">
+              <p class="work-kicker">AI &amp; automation</p>
+              <h3>Workflows that keep moving.</h3>
+              <p>Connected tools and quiet automation, so routine work progresses without constant attention.</p>
+              <a class="card-link" href="#contact" data-service="AI & business automation">Discuss automation <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="work-note reveal"><span>Note</span> Illustrative interface sketches — an interactive look at capability areas, not client work.</p>
+      </div>
+    </section>
+
     <!-- ============ Work / capabilities ============ -->
     <section class="section work" id="work" aria-labelledby="work-title">
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">04 / Selected capabilities</p>
+            <p class="kicker">05 / Selected capabilities</p>
             <h2 id="work-title">Different starting points.<br><span>One clear direction.</span></h2>
           </div>
           <p class="head-note">Launching, strengthening or modernizing — we shape the work around where your business needs to go next.</p>
@@ -403,7 +486,7 @@
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">05 / How we work</p>
+            <p class="kicker">06 / How we work</p>
             <h2 id="process-title">A clear path from<br><span>goal to growth.</span></h2>
           </div>
           <p class="head-note">Structured enough to keep work transparent, flexible enough to fit your business and timeline.</p>
@@ -455,7 +538,7 @@
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">06 / Who we work with</p>
+            <p class="kicker">07 / Who we work with</p>
             <h2 id="industries-title">Built for businesses<br><span>at every stage.</span></h2>
           </div>
           <p class="head-note">Different starting points, different goals — the same need for a digital presence that earns trust and supports growth.</p>
@@ -486,11 +569,11 @@
 
         <div class="market-strip reveal">
           <div>
-            <h3>India &amp; international markets</h3>
-            <p>We serve clients in India and worldwide, working remotely with structured communication and clear milestones — wherever you are based.</p>
+            <h3>Indore roots. Worldwide reach.</h3>
+            <p>Based in Indore, Madhya Pradesh and backed by Metal-India LLP, we serve clients across India and worldwide — remote-first, with structured communication and clear milestones, wherever you are.</p>
           </div>
           <div class="market-pills" aria-label="Markets served">
-            <span>India</span><span>Worldwide</span><span>Remote-first</span>
+            <span>Indore, India</span><span>Backed by Metal-India LLP</span><span>Worldwide</span>
           </div>
         </div>
       </div>
@@ -501,7 +584,7 @@
       <div class="shell">
         <div class="section-head split reveal">
           <div>
-            <p class="kicker">07 / Questions, answered clearly</p>
+            <p class="kicker">08 / Questions, answered clearly</p>
             <h2 id="faq-title">Before<br><span>we begin.</span></h2>
           </div>
           <p class="head-note">Straight answers, before you commit to anything. Something else on your mind? <a class="inline-link" href="#contact" data-service="General enquiry">Ask us directly</a>.</p>
@@ -526,7 +609,7 @@
           </details>
           <details class="faq-item reveal">
             <summary>Who do you work with, and where?<span class="faq-icon" aria-hidden="true">+</span></summary>
-            <p>We work with startups and emerging companies, small and medium-sized businesses, entrepreneurs and business owners, and established organizations — in India and in international markets. We work in a remote-first way, with structured communication and clear milestones.</p>
+            <p>We are based in Indore, Madhya Pradesh, backed by Metal-India LLP. We work with startups and emerging companies, small and medium-sized businesses, entrepreneurs and business owners, and established organizations — in India and in international markets, in a remote-first way with structured communication and clear milestones.</p>
           </details>
           <details class="faq-item reveal">
             <summary>How does a project begin?<span class="faq-icon" aria-hidden="true">+</span></summary>
@@ -547,7 +630,7 @@
     <!-- ============ CTA band ============ -->
     <section class="cta-band" aria-labelledby="cta-title">
       <div class="shell reveal">
-        <p class="kicker">08 / Your next move</p>
+        <p class="kicker">09 / Your next move</p>
         <h2 id="cta-title">Ready to strengthen<br><span>your foundation?</span></h2>
         <p>Tell us about your business and your goals. We’ll reply with clear, sensible next steps — whatever stage you’re at.</p>
         <a class="btn btn-primary" href="#contact" data-service="General enquiry">Start an enquiry <span aria-hidden="true">↓</span></a>
@@ -566,7 +649,7 @@
           <ul class="contact-points">
             <li>One focused service, or a connected growth roadmap</li>
             <li>For startups, SMEs and established organizations</li>
-            <li>India &amp; international markets, remote-first</li>
+            <li>Based in Indore — serving India &amp; worldwide, remote-first</li>
           </ul>
           <p class="contact-privacy">Your email address will only be used to reply to your enquiry.</p>
         </div>
@@ -623,7 +706,7 @@
     </div>
     <div class="shell footer-bottom">
       <span>© <span id="year">2026</span> Business Mart. All rights reserved.</span>
-      <span>India · Worldwide</span>
+      <span>Indore, India · Worldwide</span>
       <a class="back-top" href="#top">Back to top ↑</a>
     </div>
   </footer>

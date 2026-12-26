@@ -1,12 +1,14 @@
 # Business Mart — Digital Growth Partner Website
 
 A responsive, static single-page website for **Business Mart** — a technology-driven
-digital growth partner (**Build. Grow. Lead.**) helping startups, entrepreneurs,
+digital growth partner (**Build. Grow. Lead.**), based in Indore, Madhya Pradesh
+and backed by Metal-India LLP, helping startups, entrepreneurs,
 SMEs and established companies in India and international markets with website
 design & development, SEO, AEO (answer engine optimization), AI & business
 automation, and digital strategy & business optimization.
 
-**Visual identity:** near-black editorial surfaces, electric violet accents
+**Visual identity:** near-black editorial surfaces (with a light day mode),
+electric violet accents
 (`#7000ff` / `#9d6aff`), Inter typography with system serif italic accents.
 No build step or package installation is required.
 
@@ -36,7 +38,8 @@ server-side; no keys or email addresses are exposed in frontend code.
 - `index.html` — semantic page content, SEO/Open Graph metadata, JSON-LD
   (ProfessionalService, WebSite, FAQPage)
 - `styles.css` — the full design system (tokens, sections, responsive rules)
-- `script.js` — mobile navigation, scroll reveal, active-section tracking,
+- `script.js` — mobile navigation, day/night toggle (saved preference), scroll
+  reveal, animated-card tilt/spotlight, active-section tracking,
   service pre-fill, and the enquiry-form handler
 - `api/contact.js` — Vercel serverless endpoint proxying enquiries to Web3Forms
 - `logo.svg` (primary logo lockup), `logo-mark.svg` (BM monogram), `favicon.svg`,
@@ -45,8 +48,9 @@ server-side; no keys or email addresses are exposed in frontend code.
 ## Page journey
 
 Hero (Build. Grow. Lead.) → About → Services (five capabilities + start-here card)
-→ Why Business Mart → Selected capabilities → Process → Who we serve & markets
-→ FAQ → CTA → enquiry form (integrated in the footer).
+→ Why Business Mart → In motion (animated cards) → Selected capabilities →
+Process → Who we serve & markets → FAQ → CTA → enquiry form (footer), with a
+day-mode toggle in the header.
 
 Service cards, work cards and CTAs link to the form and pre-fill its subject
 (e.g. “SEO & organic visibility”), which is why the form asks for a subject.
