@@ -995,6 +995,63 @@ html.theme-switching *::after {
 }
 .back-top { color: var(--muted); font-weight: 600; transition: color 0.25s var(--ease); }
 .back-top:hover { color: #fff; }
+[data-theme="day"] .back-top:hover { color: var(--text); }
+
+/* ---------- Floating WhatsApp button ---------- */
+.whatsapp-float {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 90;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s var(--ease), background 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.whatsapp-float svg { width: 27px; height: 27px; }
+.whatsapp-float::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(37, 211, 102, 0.55);
+  animation: wa-pulse 2.4s ease-out infinite;
+  pointer-events: none;
+}
+@keyframes wa-pulse {
+  0% { transform: scale(1); opacity: 0.7; }
+  70%, 100% { transform: scale(1.45); opacity: 0; }
+}
+.whatsapp-float:hover { background: #1eb85a; transform: translateY(-2px) scale(1.04); box-shadow: 0 16px 38px rgba(0, 0, 0, 0.4); }
+.whatsapp-label {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translate(6px, -50%);
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.whatsapp-float:hover .whatsapp-label,
+.whatsapp-float:focus-visible .whatsapp-label { opacity: 1; transform: translate(0, -50%); }
+@media (max-width: 640px) {
+  .whatsapp-float { width: 52px; height: 52px; }
+  .whatsapp-float svg { width: 25px; height: 25px; }
+  .whatsapp-label { display: none; }
+}
 
 /* ---------- Service CTA card (6th cell) ---------- */
 .service-cta-card {

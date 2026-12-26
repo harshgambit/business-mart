@@ -51,7 +51,8 @@ Hero with live status panel (Build. Grow. Lead.) → spec strip → Services (fi
 capabilities + start-here card) → About with growth-system panel → Why Business
 Mart (six cards) → Selected capabilities (animated, tilt-interactive cards) →
 Process (six steps) → toolkit marquee → field notes → FAQ → CTA → enquiry
-form (footer), with a day-mode toggle in the header. Section structure follows
+form (footer), with a day-mode toggle in the header, and a floating WhatsApp button
+(+91 88174 34477 via wa.me). Section structure follows
 a premium agency pattern; all branding, copy and claims are Business Mart's own.
 
 Service cards, work cards and CTAs link to the form and pre-fill its subject
