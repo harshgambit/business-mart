@@ -1,9 +1,10 @@
 # Business Mart — Digital Growth Partner Website
 
-A responsive, static single-page website for **Business Mart**, a digital growth
-partner helping startups, SMEs and established companies in India and worldwide
-with website design & development, SEO, AEO (answer engine optimization),
-AI-powered business solutions, digital strategy and analytics.
+A responsive, static single-page website for **Business Mart** — a technology-driven
+digital growth partner (**Build. Grow. Lead.**) helping startups, entrepreneurs,
+SMEs and established companies in India and international markets with website
+design & development, SEO, AEO (answer engine optimization), AI & business
+automation, and digital strategy & business optimization.
 
 **Visual identity:** near-black editorial surfaces, electric violet accents
 (`#7000ff` / `#9d6aff`), Inter typography with system serif italic accents.
@@ -42,8 +43,9 @@ server-side; no keys or email addresses are exposed in frontend code.
 
 ## Page journey
 
-Hero → About → Services → Why Business Mart → Selected capabilities → Process
-→ Industries & markets → FAQ → CTA → enquiry form (integrated in the footer).
+Hero (Build. Grow. Lead.) → About → Services (five capabilities + start-here card)
+→ Why Business Mart → Selected capabilities → Process → Who we serve & markets
+→ FAQ → CTA → enquiry form (integrated in the footer).
 
 Service cards, work cards and CTAs link to the form and pre-fill its subject
 (e.g. “SEO & organic visibility”), which is why the form asks for a subject.
