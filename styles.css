@@ -155,21 +155,10 @@ img, svg { display: block; }
   gap: 24px;
 }
 
-.brand { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; }
-.brand-mark {
-  width: 38px;
-  height: 38px;
-  border: 1px solid rgba(112, 0, 255, 0.7);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-  font-size: 13px;
-  letter-spacing: -2px;
-  color: #fff;
-  background: rgba(112, 0, 255, 0.08);
-}
-.brand-mark i { font-style: normal; color: var(--violet-soft); margin-left: -3px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+.brand-logo { width: 44px; height: 44px; flex: 0 0 auto; }
+.brand-logo rect { transition: stroke-opacity 0.25s var(--ease); }
+.brand:hover .brand-logo rect { stroke-opacity: 1; }
 .brand-name { font-weight: 800; font-size: 16px; letter-spacing: -0.6px; line-height: 1.1; }
 .brand-name > span { color: var(--violet-soft); }
 .brand-name small {
@@ -427,15 +416,11 @@ img, svg { display: block; }
   text-transform: uppercase;
   color: var(--violet-soft);
 }
-.monogram-mark {
+.hero-logo {
   display: block;
-  font-size: clamp(104px, 14vw, 176px);
-  font-weight: 700;
-  line-height: 0.85;
-  letter-spacing: -0.09em;
-  color: var(--text);
+  width: clamp(150px, 17vw, 192px);
+  height: auto;
 }
-.monogram-dot { color: var(--violet); }
 .monogram-main p { margin: 22px 0 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
 .monogram-list {
   display: grid;
@@ -1086,7 +1071,7 @@ img, svg { display: block; }
   .hero h1 { font-size: clamp(54px, 16vw, 84px); }
   .hero-actions .btn { flex: 1 1 100%; }
   .hero-meta span:last-child { display: none; }
-  .monogram-mark { font-size: clamp(96px, 32vw, 150px); }
+  .hero-logo { width: clamp(132px, 38vw, 168px); }
   .service-grid, .industry-grid, .audience-grid, .work-grid { grid-template-columns: 1fr; }
   .work-card-wide { grid-column: auto; }
   .form-row { grid-template-columns: 1fr; }
