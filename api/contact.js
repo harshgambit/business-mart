@@ -6,7 +6,7 @@ export default async function handler(req, res) {
   if (!accessKey) return res.status(503).json({ success: false, message: "The contact form is not configured yet. Please try again later." });
   const { name, email, subject, message, botcheck } = req.body || {};
   if (botcheck) return res.status(200).json({ success: true });
-  if (typeof name !== "string" || name.trim().length < 2 || name.length > 100 || typeof email !== "string" || email.length > 254 || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email) || typeof subject !== "string" || subject.trim().length < 3 || subject.length > 150 || typeof message !== "string" || message.trim().length < 10 || message.length > 5000) {
+  if (typeof name !== "string" || name.trim().length < 2 || name.length > 100 || typeof email !== "string" || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || typeof subject !== "string" || subject.trim().length < 3 || subject.length > 150 || typeof message !== "string" || message.trim().length < 10 || message.length > 5000) {
     return res.status(400).json({ success: false, message: "Please check the form fields and try again." });
   }
   try {
