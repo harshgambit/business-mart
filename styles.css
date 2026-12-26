@@ -96,3 +96,25 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #a8
 .desktop-nav a.is-active{color:#fff;position:relative}
 .desktop-nav a.is-active:after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;border-radius:2px;background:#7000ff;box-shadow:0 0 10px rgba(112,0,255,.7)}
 @media(max-width:680px){.desktop-nav a.is-active:after{bottom:-5px;right:auto;width:20px}}
+
+/* FOOTER CONTACT FORM — mirrors the Harshv portfolio enquiry experience */
+.footer-contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(35px,8vw,120px);padding-top:78px;padding-bottom:82px;border-top:1px solid rgba(255,255,255,.1)}
+.footer-contact-heading h2{margin:22px 0 16px;font-size:clamp(58px,8vw,104px);font-weight:900;line-height:.86;letter-spacing:-.09em;text-transform:uppercase}
+.footer-contact-heading h2 span{color:#7000ff}
+.footer-contact-heading>p:last-child{color:#9999a3;font-size:13px;line-height:1.8}
+.footer-contact-form{display:flex;flex-direction:column;gap:20px}
+.footer-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.footer-contact-form label{display:flex;flex-direction:column;gap:9px}
+.footer-contact-form label>span{font:10px/1.4 monospace;text-transform:uppercase;letter-spacing:.18em;color:#a1a1aa}
+.footer-contact-form input:not([type=checkbox]),.footer-contact-form textarea{width:100%;border:1px solid rgba(255,255,255,.15);border-radius:0;background:rgba(255,255,255,.03);padding:16px;color:#fff;font:13px Inter,Arial,sans-serif;outline:none;transition:border-color .25s,background .25s}
+.footer-contact-form textarea{resize:vertical;min-height:130px}
+.footer-contact-form input::placeholder,.footer-contact-form textarea::placeholder{color:#62626c}
+.footer-contact-form input:focus,.footer-contact-form textarea:focus{border-color:#7000ff;background:rgba(112,0,255,.045)}
+.form-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
+.footer-form-submit{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:2px}
+.form-feedback{margin:0;color:#777782;font-size:11px;line-height:1.7}
+.form-feedback.is-success{color:#34d399}.form-feedback.is-error{color:#f87171}
+.footer-form-submit button{flex:0 0 auto;border:1px solid rgba(255,255,255,.18);cursor:pointer}
+.footer-form-submit button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:760px){.footer-contact{grid-template-columns:1fr;gap:30px;padding-top:58px;padding-bottom:60px}.footer-contact-heading h2{font-size:clamp(65px,15vw,95px)}}
+@media(max-width:520px){.footer-form-grid{grid-template-columns:1fr}.footer-form-submit{align-items:flex-start;flex-direction:column}.footer-form-submit button{width:100%}}
