@@ -1,6 +1,6 @@
 # Business Mart — Single-page website
 
-A responsive, static single-page agency website built with plain HTML, CSS and JavaScript. No build step or package installation is required.
+A responsive, static single-page agency website built with plain HTML, CSS and JavaScript. Its visual direction follows the Harshv portfolio: near-black surfaces, electric violet accents, bold uppercase typography and glass navigation. No build step or package installation is required.
 
 ## Run locally
 Open `index.html` in a browser.
