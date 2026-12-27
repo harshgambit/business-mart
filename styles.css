@@ -1,5 +1,5 @@
 /* ============================================================
-   Business Mart — design system
+   Business Mart: design system
    Near-black surfaces · electric violet · editorial typography
    One family (Inter) + system serif italic accents.
    ============================================================ */
@@ -307,7 +307,7 @@ html.theme-switching *::after {
 .btn-primary:disabled { opacity: 0.6; cursor: wait; transform: none; }
 .btn-ghost { border-color: var(--line-strong); color: var(--text); background: transparent; }
 .btn-ghost:hover { border-color: var(--violet-soft); transform: translateY(-2px); }
-.btn-ghost:hover span { transform: translateY(2px); }
+.btn-ghost:hover span { transform: translateX(3px); }
 
 .card-link {
   display: inline-flex;
@@ -1222,7 +1222,7 @@ html.theme-switching *::after {
 .sync-core b { display: block; font-size: 15px; letter-spacing: -0.01em; }
 .sync-core small { display: block; margin-top: 3px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; }
 
-/* Why — six solid cards */
+/* Why: six solid cards */
 .why-card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .why-solid { padding: 26px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); transition: border-color 0.3s var(--ease), transform 0.3s var(--ease); }
 .why-solid:hover { border-color: rgba(157, 106, 255, 0.55); transform: translateY(-3px); }
@@ -1238,7 +1238,7 @@ html.theme-switching *::after {
   color: var(--lilac); font-size: 9px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
 }
 
-/* Process — six cards */
+/* Process: six cards */
 .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .process-card { padding: 26px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); transition: border-color 0.3s var(--ease), transform 0.3s var(--ease); }
 .process-card:hover { border-color: rgba(157, 106, 255, 0.55); transform: translateY(-3px); }
@@ -1408,6 +1408,35 @@ html.theme-switching *::after {
   .work-visual { height: auto; min-height: 232px; padding: 22px 18px; }
   .section { padding-top: 60px; padding-bottom: 60px; }
 }
+
+/* ---------- Card & content alignment ---------- */
+/* Equal internal rhythm: titles and descriptions start on the same
+   baseline across every card in a row; links sit on a shared bottom
+   rule with their arrow aligned to the right edge. */
+@media (min-width: 641px) {
+  .service-card h3 { line-height: 1.25; min-height: 2.5em; }
+  .service-card > p { min-height: 5.4em; }
+  .why-solid h3, .process-card h3, .note-card h3, .work-meta h3 { line-height: 1.3; min-height: 2.6em; }
+  .work-meta p { min-height: 5.25em; }
+}
+.work-meta { display: flex; flex-direction: column; }
+.work-card .work-meta { flex: 1; }
+.service-card .card-link,
+.work-meta .card-link,
+.note-card .card-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.service-card .card-link { margin-top: auto; }
+.work-meta .card-link { margin-top: auto; }
+.note-card .card-link { margin-top: auto; }
+.service-card .card-link span,
+.work-meta .card-link span,
+.note-card .card-link span { margin-left: auto; }
 
 /* ---------- Day mode overrides ---------- */
 [data-theme="day"] .site-header { background: rgba(246, 245, 241, 0.9); }
