@@ -1615,3 +1615,11 @@ html.theme-switching *::after {
 @media (max-width: 480px) {
   .section-head .btn { width: 100%; }
 }
+
+
+/* ---------- Transparent logo + Services head stack ---------- */
+.brand-logo, .status-logo, .sync-logo { object-fit: contain; }
+.services .section-head.split > .head-stack { justify-self: end; width: 100%; max-width: 360px; }
+@media (max-width: 900px) {
+  .services .section-head.split > .head-stack { justify-self: center; text-align: center; }
+}
