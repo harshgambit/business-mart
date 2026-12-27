@@ -1,4 +1,4 @@
-/* Business Mart — interaction layer
+/* Business Mart: interaction layer
    Mobile nav · scroll reveal · active section · enquiry form.
    Form contract (unchanged): POST /api/contact
    { name, email, subject, message, botcheck } -> { success, message } */
@@ -10,6 +10,15 @@
   /* ---------- Footer year ---------- */
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* ---------- Logo tap: smooth scroll to top ---------- */
+  document.querySelectorAll('a.brand[href="#top"]').forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+      try { history.replaceState(null, "", "#top"); } catch (e) {}
+    });
+  });
 
   /* ---------- Mobile navigation ---------- */
   var menuButton = document.querySelector(".menu-toggle");
@@ -243,7 +252,7 @@
         contactForm.reset();
         subjectTouched = false;
         fieldRules.forEach(function (rule) { clearFieldError(rule.input); });
-        setFeedback("Thanks for reaching out — your message has been sent. We’ll reply by email with clear next steps.", "success");
+        setFeedback("Thanks for reaching out. Your message has been sent. We’ll reply by email with clear next steps.", "success");
         if (submitButton) submitButton.innerHTML = "Message sent ✓";
         window.setTimeout(function () {
           if (submitButton) submitButton.innerHTML = originalButtonHTML;
