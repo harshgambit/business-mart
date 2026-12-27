@@ -1580,3 +1580,38 @@ html.theme-switching *::after {
   .reveal { opacity: 1; transform: none; }
   .scroll-progress { display: none; }
 }
+
+
+/* ---------- Centered + responsive pass ---------- */
+/* Desktop: blocks that were stuck to the left now sit centered. */
+.section-head:not(.split) { text-align: center; margin-inline: auto; }
+.section-head:not(.split) .kicker { justify-content: center; }
+.faq-list { margin-inline: auto; }
+
+/* Tablet/mobile: stack, center headings, notes and action rows. */
+@media (max-width: 900px) {
+  .section-head.split { text-align: center; }
+  .section-head.split .kicker { justify-content: center; }
+  .section-head.split .head-note { justify-self: center; margin-inline: auto; }
+  .faq .section-head.split > div:last-child { justify-self: center; text-align: center; }
+  .hero-copy { text-align: center; }
+  .hero-eyebrow { justify-content: center; }
+  .hero-lead { margin-inline: auto; }
+  .hero-actions { justify-content: center; }
+  .hero-note-line { text-align: center; }
+  .about-layout > div:first-child { text-align: center; }
+  .about-text, .check-list li { margin-inline: auto; }
+  .contact-copy { text-align: center; }
+  .contact-points li, .contact-privacy { margin-inline: auto; }
+  .work-foot { justify-content: center; text-align: center; }
+}
+
+@media (max-width: 640px) {
+  .spec-item { justify-content: center; text-align: center; }
+  .footer-bar, .footer-bottom { justify-content: center; text-align: center; }
+  .footer-nav { justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .section-head .btn { width: 100%; }
+}
