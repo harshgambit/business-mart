@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Reveal from "./Reveal.jsx";
 
 const FAQS = [
   {
@@ -41,7 +42,7 @@ export default function Faq({ onService }) {
   return (
     <section className="section faq" id="faq" aria-labelledby="faq-title">
       <div className="shell">
-        <div className="section-head split reveal">
+        <Reveal className="section-head split">
           <div>
             <p className="kicker">Questions</p>
             <h2 id="faq-title">Got questions?<br /><span>We’ve got answers.</span></h2>
@@ -50,9 +51,9 @@ export default function Faq({ onService }) {
             <p className="head-note">Still curious about something? Send us a message and we will point you in the right direction.</p>
             <a className="btn btn-ghost head-link" href="#contact" onClick={() => onService("General enquiry")}>Ask us anything <span aria-hidden="true">↗</span></a>
           </div>
-        </div>
+        </Reveal>
 
-        <div className="faq-list reveal">
+        <Reveal className="faq-list">
           {FAQS.map((item, index) => {
             const isOpen = openIndex === index;
             const buttonId = `faq-button-${index}`;
@@ -84,7 +85,7 @@ export default function Faq({ onService }) {
               </div>
             );
           })}
-        </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -1,3 +1,6 @@
+import { motion } from "framer-motion";
+import { fadeUp, viewportOnce, EASE } from "./Reveal.jsx";
+import Reveal from "./Reveal.jsx";
 const iconProps = {
   className: "service-icon",
   viewBox: "0 0 24 24",
@@ -49,7 +52,7 @@ export default function Services({ onService }) {
   return (
     <section className="section services" id="services" aria-labelledby="services-title">
       <div className="shell">
-        <div className="section-head split reveal">
+        <Reveal className="section-head split">
           <div>
             <p className="kicker">Our services</p>
             <h2 id="services-title">Five services.<br /><span>One standard of care.</span></h2>
@@ -58,11 +61,11 @@ export default function Services({ onService }) {
             <p className="head-note">Start with one focused need, or combine services into a connected growth roadmap. Either way, the work is shaped around a clear business outcome.</p>
             <a className="card-link head-link" href="#contact" onClick={() => onService("Advice on where to start")}>Not sure where to start? <span aria-hidden="true">↗</span></a>
           </div>
-        </div>
+        </Reveal>
 
         <div className="service-grid">
-          {SERVICES.map((item) => (
-            <article className="service-card reveal" key={item.no}>
+          {SERVICES.map((item, index) => (
+            <motion.article className="service-card" key={item.no} variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.65, delay: (index % 3) * 0.09, ease: EASE }}>
               <div className="service-top"><span className="service-no">{item.no}</span><span className="service-tag">{item.tag}</span></div>
               {item.icon}
               <h3>{item.title}</h3>
@@ -71,10 +74,10 @@ export default function Services({ onService }) {
                 {item.points.map((point) => <li key={point}>{point}</li>)}
               </ul>
               <a className="card-link" href="#contact" onClick={() => onService(item.service)}>{item.linkLabel} <span aria-hidden="true">↗</span></a>
-            </article>
+            </motion.article>
           ))}
 
-          <article className="service-card service-cta-card reveal">
+          <motion.article className="service-card service-cta-card" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.65, delay: 0.18, ease: EASE }}>
             <div className="service-top"><span className="service-no">06</span><span className="service-tag">Start here</span></div>
             <svg {...iconProps}><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             <h3>Not sure which you need?</h3>
@@ -84,7 +87,7 @@ export default function Services({ onService }) {
               <li>Plain language, clear next steps</li>
             </ul>
             <a className="card-link" href="#contact" onClick={() => onService("Advice on where to start")}>Start with a conversation <span aria-hidden="true">↗</span></a>
-          </article>
+          </motion.article>
         </div>
       </div>
     </section>
