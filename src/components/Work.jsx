@@ -7,10 +7,7 @@ export default function Work({ onService }) {
             <p className="kicker">Selected capabilities</p>
             <h2 id="work-title">Clear capability.<br /><span>Honestly labelled.</span></h2>
           </div>
-          <div>
-            <p className="head-note">Illustrative interface concepts showing how we approach common business challenges. Each is labelled by status, with no borrowed client work.</p>
-            <a className="card-link head-link" href="#contact" onClick={() => onService("General enquiry")}>Discuss your project <span aria-hidden="true">↗</span></a>
-          </div>
+          <p className="head-note">Illustrative interface concepts showing how we approach common business challenges. Each is labelled by status, with no borrowed client work.</p>
         </div>
 
         <div className="work-grid">
@@ -75,7 +72,10 @@ export default function Work({ onService }) {
             </div>
           </article>
         </div>
-        <p className="work-note reveal"><span>Note</span> Illustrative capability areas, not client case studies or performance claims. Move your cursor over a card to interact.</p>
+        <div className="work-foot reveal">
+          <p className="work-note"><span>Note</span> Illustrative capability areas, not client case studies or performance claims. Move your cursor over a card to interact.</p>
+          <a className="card-link" href="#contact" onClick={() => onService("General enquiry")}>Discuss your project <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   );
