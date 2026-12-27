@@ -57,10 +57,7 @@ export default function Services({ onService }) {
             <p className="kicker">Our services</p>
             <h2 id="services-title">Five services.<br /><span>One standard of care.</span></h2>
           </div>
-          <div>
-            <p className="head-note">Start with one focused need, or combine services into a connected growth roadmap. Either way, the work is shaped around a clear business outcome.</p>
-            <a className="card-link head-link" href="#contact" onClick={() => onService("Advice on where to start")}>Not sure where to start? <span aria-hidden="true">↗</span></a>
-          </div>
+          <p className="head-note">Start with one focused need, or combine services into a connected growth roadmap. Either way, the work is shaped around a clear business outcome.</p>
         </Reveal>
 
         <div className="service-grid">
