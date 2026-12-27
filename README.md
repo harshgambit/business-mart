@@ -10,13 +10,15 @@ automation, and digital strategy & business optimization.
 **Visual identity:** near-black editorial surfaces (with a light day mode),
 electric violet accents
 (`#7000ff` / `#9d6aff`), Inter typography with system serif italic accents.
-No build step or package installation is required.
+Built with React + Vite; the same design and content as the previous static
+page, now componentized.
 
 ## Run locally
 
 ```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
+npm install
+npm run dev      # development server on http://localhost:5173
+npm run build    # production build into dist/
 ```
 
 > Note: the contact form POSTs to `/api/contact`, which only runs as a Vercel
@@ -25,9 +27,9 @@ python3 -m http.server 8000
 
 ## Deploy (Vercel)
 
-Import this repository into Vercel as a static site: no build command, output
-directory `.` (or blank). The `api/contact.js` function is picked up
-automatically.
+Import this repository into Vercel. The Vite framework preset is committed in
+`vercel.json` (build `npm run build`, output `dist`). The `api/contact.js`
+function is picked up automatically alongside the build.
 
 **Required environment variable:** `WEB3FORMS_ACCESS_KEY`: set it in the
 Vercel project settings. The enquiry form proxies through Web3Forms
@@ -35,15 +37,18 @@ server-side; no keys or email addresses are exposed in frontend code.
 
 ## Structure
 
-- `index.html`: semantic page content, SEO/Open Graph metadata, JSON-LD
-  (ProfessionalService, WebSite, FAQPage)
-- `styles.css`: the full design system (tokens, sections, responsive rules)
-- `script.js`: mobile navigation, day/night toggle (saved preference), scroll
-  reveal, animated-card tilt/spotlight, active-section tracking,
-  service pre-fill, and the enquiry-form handler
+- `index.html`: Vite entry shell with SEO/Open Graph metadata and JSON-LD
+  (ProfessionalService, WebSite, FAQPage); the page itself renders from React
+- `src/main.jsx` / `src/App.jsx`: app entry and composition (reveal-on-scroll,
+  card tilt, service pre-fill wiring)
+- `src/components/`: Header (nav, day/night toggle, scroll progress), Hero,
+  Services, About, Why, Work, Process, Toolkit, field Notes, FAQ accordion,
+  CTA, Footer (enquiry form), WhatsApp float, and the shared Logo
+- `src/styles.css`: the full design system (tokens, sections, responsive rules)
+- `public/`: `logo.svg` (primary lockup), `logo-mark.svg` (BM monogram),
+  `favicon.svg`, `og-cover.png` brand assets served at the site root
 - `api/contact.js`: Vercel serverless endpoint proxying enquiries to Web3Forms
-- `logo.svg` (primary logo lockup), `logo-mark.svg` (BM monogram), `favicon.svg`,
-  `og-cover.png`: brand assets and social share image
+  (unchanged contract: fields, validation, honeypot, loading states)
 
 ## Page journey
 
