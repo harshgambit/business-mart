@@ -870,6 +870,7 @@ html.theme-switching *::after {
 }
 .faq-item[open] .faq-icon, .faq-item.is-open .faq-icon { transform: rotate(45deg); background: var(--violet); color: #fff; border-color: var(--violet); }
 .faq-item p { margin: 0; padding: 0 40px 26px 4px; max-width: 700px; color: var(--muted); font-size: 14.5px; line-height: 1.85; }
+.faq-panel[hidden] { display: none; }
 
 /* ---------- CTA band ---------- */
 .cta-band {
