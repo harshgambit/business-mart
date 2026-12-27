@@ -1,0 +1,82 @@
+export default function Work({ onService }) {
+  return (
+    <section className="section work" id="work" aria-labelledby="work-title">
+      <div className="shell">
+        <div className="section-head split reveal">
+          <div>
+            <p className="kicker">Selected capabilities</p>
+            <h2 id="work-title">Clear capability.<br /><span>Honestly labelled.</span></h2>
+          </div>
+          <div>
+            <p className="head-note">Illustrative interface concepts showing how we approach common business challenges. Each is labelled by status, with no borrowed client work.</p>
+            <a className="card-link head-link" href="#contact" onClick={() => onService("General enquiry")}>Discuss your project <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div className="work-grid">
+          <article className="work-card work-card-wide motion-card reveal">
+            <div className="work-visual work-visual-web">
+              <span className="work-chip">Illustrative concept</span>
+              <div className="browser-mock" aria-hidden="true">
+                <div className="browser-bar"><i /><i /><i /><span>Your brand / Online</span></div>
+                <div className="browser-body">
+                  <b>Make the first<br />impression <em>count.</em></b>
+                  <span className="browser-shape" />
+                </div>
+              </div>
+            </div>
+            <div className="work-meta">
+              <p className="work-kicker">Business websites</p>
+              <h3>From first website to full rebuild.</h3>
+              <p>Establish a credible, high-performing digital home with a clear enquiry journey behind it.</p>
+              <a className="card-link" href="#contact" onClick={() => onService("Website design & development")}>Discuss a website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article className="work-card motion-card reveal">
+            <div className="work-visual work-visual-search">
+              <span className="work-chip">Illustrative concept</span>
+              <div className="search-mock" aria-hidden="true">
+                <span className="search-label">Search / AI discovery</span>
+                <p className="search-query">“Who can help me?”</p>
+                <div className="search-result">
+                  <span className="search-star">✳</span>
+                  <span><b>Your business, understood.</b><small>Relevant. Useful. Discoverable.</small></span>
+                  <span className="search-arrow">↗</span>
+                </div>
+                <span className="search-bars"><i /><i /><i /></span>
+              </div>
+            </div>
+            <div className="work-meta">
+              <p className="work-kicker">Search &amp; AI visibility</p>
+              <h3>Be found where decisions start.</h3>
+              <p>A stronger presence across Google search and the AI platforms customers increasingly ask first.</p>
+              <a className="card-link" href="#contact" onClick={() => onService("SEO (Search Engine Optimization)")}>Discuss visibility <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article className="work-card motion-card reveal">
+            <div className="work-visual work-visual-systems">
+              <span className="work-chip">Illustrative concept</span>
+              <div className="orbit-mock" aria-hidden="true">
+                <span className="orbit-center">↗<small>Progress</small></span>
+                <span className="orbit-dot orbit-dot-1" />
+                <span className="orbit-dot orbit-dot-2" />
+                <span className="orbit-dot orbit-dot-3" />
+                <span className="orbit-label orbit-label-1">Insight</span>
+                <span className="orbit-label orbit-label-2">Action</span>
+              </div>
+            </div>
+            <div className="work-meta">
+              <p className="work-kicker">Automation &amp; workflows</p>
+              <h3>Give your team room to focus.</h3>
+              <p>Connect your processes and automate repetitive work, so operations support growth instead of slowing it.</p>
+              <a className="card-link" href="#contact" onClick={() => onService("AI & business automation")}>Discuss automation <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p className="work-note reveal"><span>Note</span> Illustrative capability areas, not client case studies or performance claims. Move your cursor over a card to interact.</p>
+      </div>
+    </section>
+  );
+}
