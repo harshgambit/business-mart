@@ -657,7 +657,15 @@ html.theme-switching *::after {
 }
 .work-meta h3 { margin: 0 0 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.025em; }
 .work-meta p { margin: 0 0 16px; color: var(--muted); font-size: 14px; line-height: 1.75; }
-.work-note { margin: 18px 0 0; color: var(--faint); font-size: 12.5px; }
+.work-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  margin-top: 18px;
+}
+.work-note { margin: 0; color: var(--faint); font-size: 12.5px; }
 .work-note span {
   color: var(--violet-soft);
   font-weight: 700;
