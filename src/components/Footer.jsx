@@ -221,7 +221,6 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
       <div className="shell footer-bottom">
         <span>© {new Date().getFullYear()} Business Mart · Backed by Metal-India LLP. All rights reserved.</span>
         <span>Indore, India · Worldwide</span>
-        <a className="back-top" href="#top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>Back to top ↑</a>
       </div>
     </footer>
   );
