@@ -393,6 +393,8 @@ html.theme-switching *::after {
   color: var(--faint);
 }
 .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--violet); box-shadow: 0 0 12px var(--violet); flex: 0 0 auto; }
+.eyebrow-main { display: inline-flex; align-items: center; gap: 12px; }
+.eyebrow-loc { display: inline-flex; align-items: center; }
 .eyebrow-line { height: 1px; width: 48px; background: var(--line-strong); }
 
 .hero-grid {

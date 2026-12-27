@@ -15,7 +15,7 @@ export default function Hero({ onService }) {
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="shell">
-        <motion.p className="hero-eyebrow" variants={fadeUp} initial="hidden" animate="visible" transition={{ duration: 0.7, ease: EASE }}><span className="eyebrow-dot" aria-hidden="true" /> Digital growth for the modern business <span className="eyebrow-line" aria-hidden="true" /> Indore · India &amp; Worldwide</motion.p>
+        <motion.p className="hero-eyebrow" variants={fadeUp} initial="hidden" animate="visible" transition={{ duration: 0.7, ease: EASE }}><span className="eyebrow-main"><span className="eyebrow-dot" aria-hidden="true" /> Digital growth for the modern business</span> <span className="eyebrow-line" aria-hidden="true" /> <span className="eyebrow-loc">Indore · India &amp; Worldwide</span></motion.p>
         <div className="hero-grid">
           <div className="hero-copy">
             <motion.h1 id="hero-title" className="hero-brand" variants={fadeUp} initial="hidden" animate="visible" transition={{ duration: 0.75, delay: 0.08, ease: EASE }}>
