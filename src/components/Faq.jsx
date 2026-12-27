@@ -1,5 +1,6 @@
 import { useState } from "react";
-import Reveal from "./Reveal.jsx";
+import { motion } from "framer-motion";
+import Reveal, { fadeUp, viewportOnce, EASE } from "./Reveal.jsx";
 
 const FAQS = [
   {
@@ -59,7 +60,7 @@ export default function Faq({ onService }) {
             const buttonId = `faq-button-${index}`;
             const panelId = `faq-panel-${index}`;
             return (
-              <div className={isOpen ? "faq-item is-open" : "faq-item"} key={item.q}>
+              <motion.div className={isOpen ? "faq-item is-open" : "faq-item"} key={item.q} variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.55, delay: index * 0.06, ease: EASE }}>
                 <h3 className="faq-question-row">
                   <button
                     type="button"
@@ -82,7 +83,7 @@ export default function Faq({ onService }) {
                 >
                   <p>{item.a}</p>
                 </div>
-              </div>
+              </motion.div>
             );
           })}
         </Reveal>

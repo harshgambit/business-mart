@@ -1,3 +1,4 @@
+import Reveal from "./Reveal.jsx";
 const ROW_ONE = [
   "Responsive websites",
   "Technical SEO",
@@ -35,10 +36,10 @@ export default function Toolkit() {
   return (
     <section className="section toolkit" aria-labelledby="toolkit-title">
       <div className="shell">
-        <div className="section-head reveal">
+        <Reveal className="section-head">
           <p className="kicker">Capabilities in practice</p>
           <h2 id="toolkit-title">Our growth <span>toolkit.</span></h2>
-        </div>
+        </Reveal>
       </div>
       <MarqueeRow items={ROW_ONE} />
       <MarqueeRow items={ROW_TWO} reverse />

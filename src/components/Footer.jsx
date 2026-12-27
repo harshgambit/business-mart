@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import Brand from "./Logo.jsx";
+import { motion } from "framer-motion";
+import Reveal, { fadeUp, viewportOnce, EASE } from "./Reveal.jsx";
 
 const DEFAULT_FEEDBACK = "We will reply by email with clear next steps after reviewing your enquiry.";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -141,7 +143,7 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
     <footer className="site-footer">
       <section className="contact" id="contact" aria-labelledby="contact-title">
         <div className="shell contact-grid">
-          <div className="contact-copy reveal">
+          <Reveal className="contact-copy">
             <p className="kicker">Let’s talk / Tell us your goal</p>
             <h2 id="contact-title">Let’s <span>move.</span></h2>
             <p className="contact-lead">Have a project in mind, a visibility challenge, or an operation you would like to simplify? A few details here are enough for us to reply with something useful.</p>
@@ -151,11 +153,11 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
               <li>Based in Indore, serving India &amp; worldwide, remote-first</li>
             </ul>
             <p className="contact-privacy">Your email address will only be used to reply to your enquiry.</p>
-          </div>
+          </Reveal>
 
-          <form className="enquiry-form reveal" id="contact-form" noValidate onSubmit={handleSubmit}>
-            <div className="form-row">
-              <div className="field">
+          <motion.form className="enquiry-form" id="contact-form" noValidate onSubmit={handleSubmit} variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.09 } } }} initial="hidden" whileInView="visible" viewport={viewportOnce}>
+            <motion.div className="form-row" variants={fadeUp} transition={{ duration: 0.55, ease: EASE }}>
+              <motion.div className="field" variants={fadeUp} transition={{ duration: 0.55, ease: EASE }}>
                 <label htmlFor="field-name">Your name</label>
                 <input
                   {...fieldProps(rules[0])}
@@ -163,8 +165,8 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
                   placeholder="Enter your name" value={name} onChange={(e) => setName(e.target.value)}
                 />
                 <p className="field-error" id="error-name" role="alert" hidden={!errors.name}>{errors.name}</p>
-              </div>
-              <div className="field">
+              </motion.div>
+              <motion.div className="field" variants={fadeUp} transition={{ duration: 0.55, ease: EASE }}>
                 <label htmlFor="field-email">Email address</label>
                 <input
                   {...fieldProps(rules[1])}
@@ -172,9 +174,9 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
                   placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)}
                 />
                 <p className="field-error" id="error-email" role="alert" hidden={!errors.email}>{errors.email}</p>
-              </div>
-            </div>
-            <div className="field">
+              </motion.div>
+            </motion.div>
+            <motion.div className="field" variants={fadeUp} transition={{ duration: 0.55, ease: EASE }}>
               <label htmlFor="field-subject">Subject</label>
               <input
                 {...fieldProps(rules[2])}
@@ -183,8 +185,8 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
                 onChange={(e) => { onSubjectChange(e.target.value); onSubjectTouchedChange(true); }}
               />
               <p className="field-error" id="error-subject" role="alert" hidden={!errors.subject}>{errors.subject}</p>
-            </div>
-            <div className="field">
+            </motion.div>
+            <motion.div className="field" variants={fadeUp} transition={{ duration: 0.55, ease: EASE }}>
               <label htmlFor="field-message">Message</label>
               <textarea
                 {...fieldProps(rules[3])}
@@ -194,22 +196,22 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
               />
               <p className="field-hint" id="hint-message">At least 10 characters. The more context you share, the more useful our reply.</p>
               <p className="field-error" id="error-message" role="alert" hidden={!errors.message}>{errors.message}</p>
-            </div>
+            </motion.div>
             <input
               type="checkbox" name="botcheck" tabIndex="-1" autoComplete="off" aria-hidden="true"
               className="form-honeypot" checked={botcheck} onChange={(e) => setBotcheck(e.target.checked)}
             />
-            <div className="form-submit">
+            <motion.div className="form-submit" variants={fadeUp} transition={{ duration: 0.55, ease: EASE }}>
               <p className={`form-feedback${feedback.state ? ` is-${feedback.state}` : ""}`} aria-live="polite">{feedback.text}</p>
               <button className="btn btn-primary" type="submit" id="contact-submit" disabled={sending}>
                 {sending ? "Sending…" : sent ? "Message sent ✓" : <>Send message <span aria-hidden="true">↗</span></>}
               </button>
-            </div>
-          </form>
+            </motion.div>
+          </motion.form>
         </div>
       </section>
 
-      <div className="shell footer-bar">
+      <motion.div className="shell footer-bar" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.6, ease: EASE }}>
         <Brand />
         <nav className="footer-nav" aria-label="Footer navigation">
           {FOOTER_LINKS.map((link) => (
@@ -217,11 +219,11 @@ export default function Footer({ subject, onSubjectChange, subjectTouched, onSub
           ))}
         </nav>
         <p className="footer-tagline">Build. Grow. Lead.</p>
-      </div>
-      <div className="shell footer-bottom">
+      </motion.div>
+      <motion.div className="shell footer-bottom" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.6, delay: 0.1, ease: EASE }}>
         <span>© {new Date().getFullYear()} Business Mart · Backed by Metal-India LLP. All rights reserved.</span>
         <span>Indore, India · Worldwide</span>
-      </div>
+      </motion.div>
     </footer>
   );
 }
