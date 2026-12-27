@@ -52,13 +52,13 @@ export default function Faq({ onService }) {
           </div>
         </div>
 
-        <div className="faq-list">
+        <div className="faq-list reveal">
           {FAQS.map((item, index) => {
             const isOpen = openIndex === index;
             const buttonId = `faq-button-${index}`;
             const panelId = `faq-panel-${index}`;
             return (
-              <div className={isOpen ? "faq-item is-open reveal" : "faq-item reveal"} key={item.q}>
+              <div className={isOpen ? "faq-item is-open" : "faq-item"} key={item.q}>
                 <h3 className="faq-question-row">
                   <button
                     type="button"
