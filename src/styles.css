@@ -364,6 +364,11 @@ html.theme-switching *::after {
 .head-note { margin: 0; max-width: 360px; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .head-note-below { margin-top: 20px; }
 .section-head.split .head-note { justify-self: end; }
+.section-head.split > * { min-width: 0; }
+.section-head .btn { max-width: 100%; white-space: normal; }
+/* FAQ head: keep the note + button stack inside its column, right-aligned
+   like the other split heads, so the button can never overflow the shell. */
+.faq .section-head.split > div:last-child { justify-self: end; width: 100%; max-width: 360px; }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -1400,6 +1405,7 @@ html.theme-switching *::after {
   .hero-visual { justify-self: stretch; max-width: none; }
   .section-head.split { grid-template-columns: 1fr; align-items: start; }
   .section-head.split .head-note { justify-self: start; }
+  .faq .section-head.split > div:last-child { justify-self: start; }
   .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .why-grid { grid-template-columns: 1fr; }
   .why-card { min-height: 0; padding-bottom: 54px; border-right: 0; border-bottom: 1px solid var(--line); }
