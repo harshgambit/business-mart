@@ -12,6 +12,7 @@ import Faq from "./components/Faq.jsx";
 import Cta from "./components/Cta.jsx";
 import Footer from "./components/Footer.jsx";
 import WhatsAppFloat from "./components/WhatsAppFloat.jsx";
+import BackToTop from "./components/BackToTop.jsx";
 
 export default function App() {
   const [subject, setSubject] = useState("");
@@ -108,6 +109,7 @@ export default function App() {
         onSubjectTouchedChange={setSubjectTouched}
         onSubjectReset={resetSubject}
       />
+      <BackToTop />
       <WhatsAppFloat />
     </>
   );
