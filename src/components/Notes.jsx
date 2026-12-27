@@ -1,3 +1,6 @@
+import { motion } from "framer-motion";
+import { fadeUp, viewportOnce, EASE } from "./Reveal.jsx";
+import Reveal from "./Reveal.jsx";
 const NOTES = [
   {
     no: "01",
@@ -23,22 +26,22 @@ export default function Notes({ onService }) {
   return (
     <section className="section notes" aria-labelledby="notes-title">
       <div className="shell">
-        <div className="section-head split reveal">
+        <Reveal className="section-head split">
           <div>
             <p className="kicker">Field notes</p>
             <h2 id="notes-title">Practical notes on<br /><span>growing online.</span></h2>
           </div>
           <p className="head-note">Short, useful thinking from the work: no hype, no jargon. Bring us the question behind yours.</p>
-        </div>
+        </Reveal>
 
         <div className="note-grid">
-          {NOTES.map((note) => (
-            <article className="note-card reveal" key={note.no}>
+          {NOTES.map((note, index) => (
+            <motion.article className="note-card" key={note.no} variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.65, delay: (index % 3) * 0.09, ease: EASE }}>
               <p className="note-top"><span>{note.no}</span></p>
               <h3>{note.title}</h3>
               <p>{note.text}</p>
               <a className="card-link" href="#contact" onClick={() => onService(note.service)}>Talk it through <span aria-hidden="true">↗</span></a>
-            </article>
+            </motion.article>
           ))}
         </div>
       </div>

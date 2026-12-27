@@ -1,3 +1,6 @@
+import { motion } from "framer-motion";
+import { fadeUp, viewportOnce, EASE } from "./Reveal.jsx";
+import Reveal from "./Reveal.jsx";
 const REASONS = [
   { no: "01", title: "Strategy before tools", text: "We start with the outcome you need, then choose the right mix of design, technology and visibility." },
   { no: "02", title: "One connected picture", text: "Your website, search presence, AI discoverability and operations reinforce each other, not operate in silos." },
@@ -11,21 +14,21 @@ export default function Why() {
   return (
     <section className="section why" aria-labelledby="why-title">
       <div className="shell">
-        <div className="section-head split reveal">
+        <Reveal className="section-head split">
           <div>
             <p className="kicker">Why businesses choose us</p>
             <h2 id="why-title">We don’t just build websites.<br /><span>We solve business problems.</span></h2>
           </div>
           <p className="head-note">Technology should serve a business outcome: credibility, visibility, enquiries or time saved. That is how every engagement is judged.</p>
-        </div>
+        </Reveal>
 
         <div className="why-card-grid">
-          {REASONS.map((reason) => (
-            <article className="why-solid reveal" key={reason.no}>
+          {REASONS.map((reason, index) => (
+            <motion.article className="why-solid" key={reason.no} variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.65, delay: (index % 3) * 0.09, ease: EASE }}>
               <span className="why-no">{reason.no}</span>
               <h3>{reason.title}</h3>
               <p>{reason.text}</p>
-            </article>
+            </motion.article>
           ))}
         </div>
       </div>

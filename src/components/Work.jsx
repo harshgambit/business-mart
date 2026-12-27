@@ -1,17 +1,20 @@
+import { motion } from "framer-motion";
+import { fadeUp, viewportOnce, EASE } from "./Reveal.jsx";
+import Reveal from "./Reveal.jsx";
 export default function Work({ onService }) {
   return (
     <section className="section work" id="work" aria-labelledby="work-title">
       <div className="shell">
-        <div className="section-head split reveal">
+        <Reveal className="section-head split">
           <div>
             <p className="kicker">Selected capabilities</p>
             <h2 id="work-title">Clear capability.<br /><span>Honestly labelled.</span></h2>
           </div>
           <p className="head-note">Illustrative interface concepts showing how we approach common business challenges. Each is labelled by status, with no borrowed client work.</p>
-        </div>
+        </Reveal>
 
         <div className="work-grid">
-          <article className="work-card work-card-wide motion-card reveal">
+          <motion.article className="work-card work-card-wide motion-card" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.65, delay: 0, ease: EASE }}>
             <div className="work-visual work-visual-web">
               <span className="work-chip">Illustrative concept</span>
               <div className="browser-mock" aria-hidden="true">
@@ -28,9 +31,9 @@ export default function Work({ onService }) {
               <p>Establish a credible, high-performing digital home with a clear enquiry journey behind it.</p>
               <a className="card-link" href="#contact" onClick={() => onService("Website design & development")}>Discuss a website <span aria-hidden="true">↗</span></a>
             </div>
-          </article>
+          </motion.article>
 
-          <article className="work-card motion-card reveal">
+          <motion.article className="work-card motion-card" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.65, delay: 0.1, ease: EASE }}>
             <div className="work-visual work-visual-search">
               <span className="work-chip">Illustrative concept</span>
               <div className="search-mock" aria-hidden="true">
@@ -50,9 +53,9 @@ export default function Work({ onService }) {
               <p>A stronger presence across Google search and the AI platforms customers increasingly ask first.</p>
               <a className="card-link" href="#contact" onClick={() => onService("SEO (Search Engine Optimization)")}>Discuss visibility <span aria-hidden="true">↗</span></a>
             </div>
-          </article>
+          </motion.article>
 
-          <article className="work-card motion-card reveal">
+          <motion.article className="work-card motion-card" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewportOnce} transition={{ duration: 0.65, delay: 0.2, ease: EASE }}>
             <div className="work-visual work-visual-systems">
               <span className="work-chip">Illustrative concept</span>
               <div className="orbit-mock" aria-hidden="true">
@@ -70,12 +73,12 @@ export default function Work({ onService }) {
               <p>Connect your processes and automate repetitive work, so operations support growth instead of slowing it.</p>
               <a className="card-link" href="#contact" onClick={() => onService("AI & business automation")}>Discuss automation <span aria-hidden="true">↗</span></a>
             </div>
-          </article>
+          </motion.article>
         </div>
-        <div className="work-foot reveal">
+        <Reveal className="work-foot" delay={0.1}>
           <p className="work-note"><span>Note</span> Illustrative capability areas, not client case studies or performance claims. Move your cursor over a card to interact.</p>
           <a className="card-link" href="#contact" onClick={() => onService("General enquiry")}>Discuss your project <span aria-hidden="true">↗</span></a>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { MotionConfig } from "framer-motion";
 import Header from "./components/Header.jsx";
 import Hero, { SpecStrip } from "./components/Hero.jsx";
 import Services from "./components/Services.jsx";
@@ -86,7 +87,7 @@ export default function App() {
   }, []);
 
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Header onService={handleService} />
       <main id="main-content">
@@ -111,6 +112,6 @@ export default function App() {
       />
       <BackToTop />
       <WhatsAppFloat />
-    </>
+    </MotionConfig>
   );
 }
